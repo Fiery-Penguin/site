@@ -4,7 +4,7 @@ function base64ToUtf8(str) {
 
 async function fetchAndDisplayRSS() {
    try {
-      const response = await fetch('/RSS/rs.xml');
+      const response = await fetch('RSS/rs.xml');
       const data = await response.text();
 
       const parser = new DOMParser();
