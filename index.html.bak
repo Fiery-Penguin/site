@@ -1,0 +1,1559 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>  <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="da-DK"> <![endif]-->
+<!--[if IE 7]>     <html class="no-js lt-ie9 lt-ie8" lang="da-DK"> <![endif]-->
+<!--[if IE 8]>     <html class="no-js lt-ie9" lang="da-DK"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="da-DK"> <!--<![endif]-->
+    <head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="profile" href="http://gmpg.org/xfn/11">
+	<link rel="pingback" href="https://arbejderen.dk/xmlrpc.php">
+	<link rel="preconnect" rel="stylesheet" href="https://use.typekit.net/beo1bks.css">
+	<link rel="shortcut icon" href="https://arbejderen.dk/wp-content/themes/Arbejderen/img/favicon.ico" type="image/vnd.microsoft.icon" />
+	
+	<!-- Cookiebot -->
+	<script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="44312dd4-333c-4c65-9980-fb91f044f07c" data-blockingmode="auto" type="text/javascript"></script>
+	
+
+  <script>
+  show_pops = false; // state variable for popularPostsApp
+  function popularPostsApp() {
+    return {
+      articles : [],
+      getPopularArticles(event) {
+        console.log('click')
+        var viewModel = this;
+        if (!(show_pops)) {
+          jQuery.getJSON({
+            dataType : 'json',
+            url : '/wp-json/arbejderen-api/popular_posts',
+            success : function(data) {
+              jQuery('#popular-posts').addClass('active');
+              show_pops = true;
+              viewModel.articles = viewModel.articles.concat(data.posts);
+            }
+          });
+        } else {
+          jQuery('#popular-posts').removeClass('active');
+          show_pops = false;
+          this.articles = [];
+        }
+      },
+      hidePopularArticles(event) {
+        jQuery('#popular-posts').removeClass('active');
+        show_pops = false;
+        this.articles = [];
+      }
+    }
+  }
+  </script>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ERSPZ4XBR2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-ERSPZ4XBR2');
+  </script>
+
+	<!--wordpress head-->
+	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+	<style>img:is([sizes="auto" i], [sizes^="auto," i]) { contain-intrinsic-size: 3000px 1500px }</style>
+	
+	<!-- This site is optimized with the Yoast SEO plugin v26.2 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Danmark taber i EU-strid om mindstelønsdirektiv</title>
+	<link rel="canonical" href="https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/" />
+	<meta property="og:locale" content="da_DK" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Danmark taber i EU-strid om mindstelønsdirektiv" />
+	<meta property="og:description" content="Tirsdag den 11. november 2025. Dommens dag, som fagbevægelsen har kaldt dagen, hvor EU-domstolen afgør, om EU&#8217;s mindstelønsdirektiv, som påstået af Danmark, er i strid med EU&#8217;s egen grundlov. Klokken nærmer sig 9.10, da EU-dommerne endelig indtager sæderne ved det halvrunde podie for enden af retssalen. Dommen går Danmark imod. EU-domstolen opretholder mindstelønsdirektivets grundlæggende bestemmelser, &hellip;" />
+	<meta property="og:url" content="https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/" />
+	<meta property="og:site_name" content="Arbejderen" />
+	<meta property="article:publisher" content="https://www.facebook.com/arbejderen" />
+	<meta property="article:published_time" content="2025-11-11T09:27:21+00:00" />
+	<meta property="article:modified_time" content="2025-11-11T10:14:28+00:00" />
+	<meta property="og:image" content="https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-e1762848160894-1024x559.png" />
+	<meta property="og:image:width" content="1024" />
+	<meta property="og:image:height" content="559" />
+	<meta property="og:image:type" content="image/png" />
+	<meta name="author" content="Connie Trudslev" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:creator" content="@Arbejderen" />
+	<meta name="twitter:site" content="@Arbejderen" />
+	<meta name="twitter:label1" content="Skrevet af" />
+	<meta name="twitter:data1" content="Connie Trudslev" />
+	<meta name="twitter:label2" content="Estimeret læsetid" />
+	<meta name="twitter:data2" content="3 minutter" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/#article","isPartOf":{"@id":"https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/"},"author":{"name":"Connie Trudslev","@id":"https://arbejderen.dk/#/schema/person/b0a69f3b793ec9722c86b2811e20e852"},"headline":"Danmark taber i EU-strid om mindstelønsdirektiv","datePublished":"2025-11-11T09:27:21+00:00","dateModified":"2025-11-11T10:14:28+00:00","mainEntityOfPage":{"@id":"https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/"},"wordCount":446,"commentCount":0,"publisher":{"@id":"https://arbejderen.dk/#organization"},"image":{"@id":"https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/#primaryimage"},"thumbnailUrl":"https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-e1762848160894.png","keywords":["arbejdsgiver","arbejdsmarked","Den Danske Model","EU","fagbevægelse","mindstelønsdirektiv"],"articleSection":["Fagligt"],"inLanguage":"da-DK","potentialAction":[{"@type":"CommentAction","name":"Comment","target":["https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/#respond"]}]},{"@type":"WebPage","@id":"https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/","url":"https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/","name":"Danmark taber i EU-strid om mindstelønsdirektiv","isPartOf":{"@id":"https://arbejderen.dk/#website"},"primaryImageOfPage":{"@id":"https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/#primaryimage"},"image":{"@id":"https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/#primaryimage"},"thumbnailUrl":"https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-e1762848160894.png","datePublished":"2025-11-11T09:27:21+00:00","dateModified":"2025-11-11T10:14:28+00:00","breadcrumb":{"@id":"https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/#breadcrumb"},"inLanguage":"da-DK","potentialAction":[{"@type":"ReadAction","target":["https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/"]}]},{"@type":"ImageObject","inLanguage":"da-DK","@id":"https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/#primaryimage","url":"https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-e1762848160894.png","contentUrl":"https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-e1762848160894.png","width":2057,"height":1122},{"@type":"BreadcrumbList","@id":"https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://arbejderen.dk/"},{"@type":"ListItem","position":2,"name":"Danmark taber i EU-strid om mindstelønsdirektiv"}]},{"@type":"WebSite","@id":"https://arbejderen.dk/#website","url":"https://arbejderen.dk/","name":"Arbejderen","description":"Danmarks eneste røde dagblad","publisher":{"@id":"https://arbejderen.dk/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://arbejderen.dk/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"da-DK"},{"@type":"Organization","@id":"https://arbejderen.dk/#organization","name":"Arbejderen","url":"https://arbejderen.dk/","logo":{"@type":"ImageObject","inLanguage":"da-DK","@id":"https://arbejderen.dk/#/schema/logo/image/","url":"https://arbejderen.dk/wp-content/uploads/2021/05/Logo.png","contentUrl":"https://arbejderen.dk/wp-content/uploads/2021/05/Logo.png","width":250,"height":250,"caption":"Arbejderen"},"image":{"@id":"https://arbejderen.dk/#/schema/logo/image/"},"sameAs":["https://www.facebook.com/arbejderen","https://x.com/Arbejderen","https://www.instagram.com/arbejderen/","https://www.youtube.com/channel/UCgdi47-cxS64ymUMOlvgJ7g","https://da.wikipedia.org/wiki/Dagbladet_Arbejderen"]},{"@type":"Person","@id":"https://arbejderen.dk/#/schema/person/b0a69f3b793ec9722c86b2811e20e852","name":"Connie Trudslev","image":{"@type":"ImageObject","inLanguage":"da-DK","@id":"https://arbejderen.dk/#/schema/person/image/","url":"https://secure.gravatar.com/avatar/fd1d1cd63370c89b7c5030e092449dfa239c38d64947fd1f8d63a0ab86c010a3?s=96&d=mm&r=g","contentUrl":"https://secure.gravatar.com/avatar/fd1d1cd63370c89b7c5030e092449dfa239c38d64947fd1f8d63a0ab86c010a3?s=96&d=mm&r=g","caption":"Connie Trudslev"},"url":"https://arbejderen.dk/author/nocarbejderen-dk/"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//arbejderen.dk' />
+<script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16.0.1\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/arbejderen.dk\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.8.3"}};
+/*! This file is auto-generated */
+!function(s,n){var o,i,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),a=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===a[t]})}function u(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);for(var n=e.getImageData(16,16,1,1),a=0;a<n.data.length;a++)if(0!==n.data[a])return!1;return!0}function f(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\udedf")}return!1}function g(e,t,n,a){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):s.createElement("canvas"),o=r.getContext("2d",{willReadFrequently:!0}),i=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(function(e){i[e]=t(o,e,n,a)}),i}function t(e){var t=s.createElement("script");t.src=e,t.defer=!0,s.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",i=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){s.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+g.toString()+"("+[JSON.stringify(i),f.toString(),p.toString(),u.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"}),r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=function(e){c(n=e.data),r.terminate(),t(n)})}catch(e){}c(n=g(i,f,p,u))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<link rel='stylesheet' id='dashicons-css' href='https://arbejderen.dk/wp-includes/css/dashicons.min.css?ver=6.8.3' type='text/css' media='all' />
+<link rel='stylesheet' id='post-views-counter-frontend-css' href='https://arbejderen.dk/wp-content/plugins/post-views-counter/css/frontend.min.css?ver=1.5.6' type='text/css' media='all' />
+<style id='wp-emoji-styles-inline-css' type='text/css'>
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://arbejderen.dk/wp-includes/css/dist/block-library/style.min.css?ver=6.8.3' type='text/css' media='all' />
+<style id='wp-block-library-theme-inline-css' type='text/css'>
+.wp-block-audio :where(figcaption){color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-audio :where(figcaption){color:#ffffffa6}.wp-block-audio{margin:0 0 1em}.wp-block-code{border:1px solid #ccc;border-radius:4px;font-family:Menlo,Consolas,monaco,monospace;padding:.8em 1em}.wp-block-embed :where(figcaption){color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-embed :where(figcaption){color:#ffffffa6}.wp-block-embed{margin:0 0 1em}.blocks-gallery-caption{color:#555;font-size:13px;text-align:center}.is-dark-theme .blocks-gallery-caption{color:#ffffffa6}:root :where(.wp-block-image figcaption){color:#555;font-size:13px;text-align:center}.is-dark-theme :root :where(.wp-block-image figcaption){color:#ffffffa6}.wp-block-image{margin:0 0 1em}.wp-block-pullquote{border-bottom:4px solid;border-top:4px solid;color:currentColor;margin-bottom:1.75em}.wp-block-pullquote cite,.wp-block-pullquote footer,.wp-block-pullquote__citation{color:currentColor;font-size:.8125em;font-style:normal;text-transform:uppercase}.wp-block-quote{border-left:.25em solid;margin:0 0 1.75em;padding-left:1em}.wp-block-quote cite,.wp-block-quote footer{color:currentColor;font-size:.8125em;font-style:normal;position:relative}.wp-block-quote:where(.has-text-align-right){border-left:none;border-right:.25em solid;padding-left:0;padding-right:1em}.wp-block-quote:where(.has-text-align-center){border:none;padding-left:0}.wp-block-quote.is-large,.wp-block-quote.is-style-large,.wp-block-quote:where(.is-style-plain){border:none}.wp-block-search .wp-block-search__label{font-weight:700}.wp-block-search__button{border:1px solid #ccc;padding:.375em .625em}:where(.wp-block-group.has-background){padding:1.25em 2.375em}.wp-block-separator.has-css-opacity{opacity:.4}.wp-block-separator{border:none;border-bottom:2px solid;margin-left:auto;margin-right:auto}.wp-block-separator.has-alpha-channel-opacity{opacity:1}.wp-block-separator:not(.is-style-wide):not(.is-style-dots){width:100px}.wp-block-separator.has-background:not(.is-style-dots){border-bottom:none;height:1px}.wp-block-separator.has-background:not(.is-style-wide):not(.is-style-dots){height:2px}.wp-block-table{margin:0 0 1em}.wp-block-table td,.wp-block-table th{word-break:normal}.wp-block-table :where(figcaption){color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-table :where(figcaption){color:#ffffffa6}.wp-block-video :where(figcaption){color:#555;font-size:13px;text-align:center}.is-dark-theme .wp-block-video :where(figcaption){color:#ffffffa6}.wp-block-video{margin:0 0 1em}:root :where(.wp-block-template-part.has-background){margin-bottom:0;margin-top:0;padding:1.25em 2.375em}
+</style>
+<style id='classic-theme-styles-inline-css' type='text/css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id='global-styles-inline-css' type='text/css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='contact-form-7-css' href='https://arbejderen.dk/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.2' type='text/css' media='all' />
+<link rel='stylesheet' id='prefix-style-css' href='https://arbejderen.dk/wp-content/plugins/faktaboks/faktaboks.css?ver=6.8.3' type='text/css' media='all' />
+<link rel='stylesheet' id='rabotnik-events-plugin-css' href='https://arbejderen.dk/wp-content/plugins/rabotnik-events-plugin/rabotnik-events-plugin.css?ver=6.8.3' type='text/css' media='all' />
+<link rel='stylesheet' id='ppress-frontend-css' href='https://arbejderen.dk/wp-content/plugins/wp-user-avatar/assets/css/frontend.min.css?ver=4.16.6' type='text/css' media='all' />
+<link rel='stylesheet' id='ppress-flatpickr-css' href='https://arbejderen.dk/wp-content/plugins/wp-user-avatar/assets/flatpickr/flatpickr.min.css?ver=4.16.6' type='text/css' media='all' />
+<link rel='stylesheet' id='ppress-select2-css' href='https://arbejderen.dk/wp-content/plugins/wp-user-avatar/assets/select2/select2.min.css?ver=6.8.3' type='text/css' media='all' />
+<link rel='stylesheet' id='wpum-frontend-css' href='https://arbejderen.dk/wp-content/plugins/wp-user-manager/assets/css/wpum.min.css?ver=2.9.12' type='text/css' media='all' />
+<link rel='stylesheet' id='bootstrap-style-css' href='https://arbejderen.dk/wp-content/themes/Arbejderen/css/bootstrap.min.css?ver=3.4.1' type='text/css' media='all' />
+<link rel='stylesheet' id='bootstrap-reboot-css' href='https://arbejderen.dk/wp-content/themes/Arbejderen/css/bootstrap-reboot.min.css?ver=4.5.3' type='text/css' media='all' />
+<link rel='stylesheet' id='forkawesome-style-css' href='https://arbejderen.dk/wp-content/themes/Arbejderen/css/fork-awesome.min.css?ver=1.1.7' type='text/css' media='all' />
+<link rel='stylesheet' id='main-style-css' href='https://arbejderen.dk/wp-content/themes/Arbejderen/css/main.css?ver=1.1.3' type='text/css' media='all' />
+<link rel='stylesheet' id='bootstrap-basic-style-css' href='https://arbejderen.dk/wp-content/themes/Arbejderen/style.css?ver=1.1.3' type='text/css' media='all' />
+<script type="text/javascript" src="https://arbejderen.dk/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+<script type="text/javascript" src="https://arbejderen.dk/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js"></script>
+<script type="text/javascript" src="https://arbejderen.dk/wp-content/plugins/wp-user-avatar/assets/flatpickr/flatpickr.min.js?ver=4.16.6" id="ppress-flatpickr-js"></script>
+<script type="text/javascript" src="https://arbejderen.dk/wp-content/plugins/wp-user-avatar/assets/select2/select2.min.js?ver=4.16.6" id="ppress-select2-js"></script>
+<script type="text/javascript" src="https://arbejderen.dk/wp-content/themes/Arbejderen/js/vendor/alpine.min.js?ver=2.7.0" id="alpinejs-js"></script>
+<link rel="https://api.w.org/" href="https://arbejderen.dk/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://arbejderen.dk/wp-json/wp/v2/posts/324368" /><link rel='shortlink' href='https://arbejderen.dk/?p=324368' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://arbejderen.dk/wp-json/oembed/1.0/embed?url=https%3A%2F%2Farbejderen.dk%2Ffagligt%2Fdanmark-taber-i-eu-strid-om-mindsteloensdirektiv%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://arbejderen.dk/wp-json/oembed/1.0/embed?url=https%3A%2F%2Farbejderen.dk%2Ffagligt%2Fdanmark-taber-i-eu-strid-om-mindsteloensdirektiv%2F&#038;format=xml" />
+
+<!-- This site is using AdRotate v5.8.24 Professional to display their advertisements - https://ajdg.solutions/ -->
+<!-- AdRotate CSS -->
+<style type="text/css" media="screen">
+	.g { margin:0px; padding:0px; overflow:hidden; line-height:1; zoom:1; }
+	.g img { height:auto; }
+	.g-col { position:relative; float:left; }
+	.g-col:first-child { margin-left: 0; }
+	.g-col:last-child { margin-right: 0; }
+	@media only screen and (max-width: 480px) {
+		.g-col, .g-dyn, .g-single { width:100%; margin-left:0; margin-right:0; }
+	}
+</style>
+<!-- /AdRotate CSS -->
+
+<script type="text/javascript">
+	window._se_plugin_version = '8.1.9';
+</script>
+    </head>
+
+    <body class="wp-singular post-template-default single single-post postid-324368 single-format-standard wp-embed-responsive wp-theme-Arbejderen">
+	<div id="sections-sidebar" class="sidenav">
+	    <div class="sidenav-inner">
+		<a href="javascript:void(0)" class="closebtn" onclick="closeNav()">
+		    <i class="fa fa-bars" aria-hidden="true"></i> Sektioner
+		</a>
+		<hr>
+		<ul id="menu-sektioner" class="nav navbar-nav section-menu-container"><li id="menu-item-3466" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3466"><a href="https://arbejderen.dk/leder/">Arbejderen mener</a></li>
+<li id="menu-item-25" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-25"><a href="https://arbejderen.dk/fagligt/">Fagligt</a></li>
+<li id="menu-item-23" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-23"><a href="https://arbejderen.dk/indland/">Indland</a></li>
+<li id="menu-item-26" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-26"><a href="https://arbejderen.dk/udland/">Udland</a></li>
+<li id="menu-item-268" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-268"><a href="https://arbejderen.dk/kultur/">Kultur</a></li>
+<li id="menu-item-32" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32"><a href="/kalender/">Kalender</a></li>
+<li id="menu-item-34" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-34"><a href="/blog">Blogs</a></li>
+<li id="menu-item-5849" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-5849"><a href="https://arbejderen.dk/debat/">Debat</a></li>
+<li id="menu-item-30854" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-30854"><a href="https://arbejderen.dk/laeser-til-laeser/">Læser til Læser</a></li>
+<li id="menu-item-27" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-27"><a href="https://arbejderen.dk/navne/">Navne</a></li>
+<li id="menu-item-29" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-29"><a href="https://arbejderen.dk/historie/">Historie</a></li>
+<li id="menu-item-30" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-30"><a href="https://arbejderen.dk/teori/">Teori</a></li>
+</ul>		<hr>
+		<div class="more-links row">
+		    <a class="col-12 p0" href="https://soundcloud.com/arbejderen" target="_blank" rel="nofollow">
+			<span class="fa-stack fa-lg">
+			    <i class="fa fa-circle fa-stack-2x"></i>
+			    <i class="fa fa-soundcloud fa-stack-1x fa-inverse"></i>
+			</span>	Soundcloud
+		    </a>
+                          <a href="https://abonnement.arbejderen.dk" class="col-12 p0" rel="nofollow">
+                       <i class="fa fa-bell" aria-hidden="true"></i><span class="label"> Abonner</span>
+                  </a>
+            
+                    <span class="anchor-replacement col-12 p0">
+            <i class="fa fa-lock" aria-hidden="true"></i><span class="label"> <a rel="nofollow" href="https://arbejderen.dk/log-ind/">Log ind</a></span>
+          </span>
+    </div>
+		<hr>
+		<div class="sidemenu-btn">
+		    <a href="https://arbejderen.dk/om-dagbladet-arbejderen" rel="nofollow">Om Arbejderen</a>
+		</div>
+		<div class="social-media row">
+		    <div class="col-md-4 p0">
+			<a href="https://www.facebook.com/arbejderen/" target="_blank" rel="nofollow">
+			    <i class="fa fa-facebook" aria-hidden="true"></i>
+			</a>
+		    </div>
+		    <div class="col-md-4 p0">
+			<a href="https://twitter.com/arbejderen" target="_blank" rel="nofollow">
+			    <i class="fa fa-twitter" aria-hidden="true"></i>
+			</a>
+		    </div>
+		    <div class="col-md-4 p0">
+			<a href="https://www.instagram.com/arbejderen/" target="_blank" rel="nofollow">
+			    <i class="fa fa-instagram" aria-hidden="true"></i>
+			</a>
+		    </div>
+		</div>
+	    </div>
+	</div>
+	<!--[if lt IE 8]>
+	    <p class="ancient-browser-alert">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/" target="_blank">upgrade your browser</a>.</p>
+	<![endif]-->
+
+
+		<div class="container-fluid header-container main-menu">
+	    	    <header role="banner" x-data="popularPostsApp()">
+		<div class="row site-branding">
+		    <div class="col-md-4 site-title hide-mobile">
+			<span class="section-menu" onclick="openNav()"><i class="fa fa-bars" aria-hidden="true"></i> Sektioner</span>
+			<form role="search" method="get" class="search-form form" action="https://arbejderen.dk/">
+			    <div class="search">
+					<script async src="https://cse.google.com/cse.js?cx=012919273936202890892:4srqez4ztru"></script>
+          <div class="gcse-search"></div>
+          </div>
+			</form>
+		    </div>
+          <div class="col-md-4 col-10 logo">
+            <a href="https://arbejderen.dk/">
+              <img src="https://arbejderen.dk/wp-content/themes/Arbejderen/img/arbejderen_logo_red.png" />
+            </a>
+    	    </div>
+          <div class="navbar-toggler-proxy col-2 d-md-none" onclick="jQuery('.navbar-toggler').trigger('click');">
+            <div onclick="MobileMenuAnimation(this);">
+              <div class="bar1"></div>
+              <div class="bar2"></div>
+              <div class="bar3"></div>
+            </div>
+          </div>
+		    <div class="col-md-4 page-header-top-right hide-mobile">
+          <div class="row">
+      			<div class="col">
+      			    <a href="https://soundcloud.com/arbejderen" target="_blank" rel="nofollow">
+      				<span class="fa-stack fa-lg">
+      				    <i class="fa fa-circle fa-stack-2x"></i>
+      				    <i class="fa fa-soundcloud fa-stack-1x fa-inverse"></i>
+      				</span><span class="label"> Soundcloud</span>
+      			    </a>
+              </div>
+              <span class="d-xl-block d-none vline"></span>
+              <div class="col">
+                <!-- popular-posts -->
+                <span id="popular-posts" class="popular-posts-app">
+                  <a href="#" @click="getPopularArticles($event)" @click.away="hidePopularArticles($event)"><i class="fa fa-heart" aria-hidden="true"></i><span class="label"> Populære</span></a>
+                </span>
+                <!-- .popular-posts -->
+      			</div>
+            <span class="d-xl-block d-none vline"></span>
+
+                              <div class="col">
+            			    <a href="https://abonnement.arbejderen.dk" rel="nofollow">
+            				       <i class="fa fa-bell" aria-hidden="true"></i><span class="label"> Abonner</span>
+            			    </a>
+                  </div>
+                              <span class="d-xl-block d-none vline"></span>
+            <div class="col">
+                            <span class="anchor-replacement">
+                <a href="/log-ind"
+                  <i class="fa fa-lock" aria-hidden="true"></i><span class="label"> <a rel="nofollow" href="https://arbejderen.dk/log-ind/">Log ind</a></span>
+                </a>
+              </span>
+            </div>
+          </div>
+		    </div>
+		</div><!--.site-branding-->
+
+    <div id="popular-posts-container">
+      <div class="container">
+        <div class="row">
+          <template x-for="(article, index) in articles" :key="index">
+            <a x-bind:href="article.permalink" class="col-12 col-md-6 col-lg-3">
+              <div class="article" x-bind:href="article.permalink">
+                <span class="count" x-text="index+1"></span>
+                <img x-bind:src="article.featured_image_thumb" class="img-fluid"></img>
+                <span class="category" x-text="article.category"></span>
+                <span class="kicker" x-text="article.kicker"></span>
+                <h2 x-text="article.title"></h2>
+              </div>
+            </a>
+          </template>
+        </div>
+      </div>
+    </div>
+
+	    </header>
+
+      <nav class="navbar navbar-expand-lg navbar-light">
+        <button style="display:none;" class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse d-md-flex" id="navbarSupportedContent">
+
+          <!-- DESKTOP NAV CONTENT -->
+
+          <ul class="navbar-nav mr-auto d-none d-md-flex desktop-nav">
+            <li class="nav-item">
+              Temaer:
+            </li>
+            <ul id="menu-temaer" class="nav navbar-nav"><li id="menu-item-8940" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-8940"><a href="https://arbejderen.dk/tema/magasinet-arbejderen/">Magasinet Arbejderen</a></li>
+<li id="menu-item-318409" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-318409"><a href="https://arbejderen.dk/tema/kv25/">KV25</a></li>
+<li id="menu-item-238794" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-238794"><a href="https://arbejderen.dk/tema/palaestina/">Palæstina</a></li>
+<li id="menu-item-312117" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-312117"><a href="https://arbejderen.dk/tema/eu-formandskab-2025/">EU-formandskab 2025</a></li>
+<li id="menu-item-309953" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-309953"><a href="https://arbejderen.dk/tema/usa-baser/">USA-baser</a></li>
+<li id="menu-item-18" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-18"><a href="https://arbejderen.dk/tema/arbejderens-temaside-om-ghettolov-og-ghettolister/">Ghettolov</a></li>
+<li id="menu-item-11007" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-11007"><a href="https://arbejderen.dk/tema/klima/">Klima</a></li>
+<li id="menu-item-78549" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-78549"><a href="https://arbejderen.dk/tema/kina/">Kina</a></li>
+<li id="menu-item-148891" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-148891"><a href="https://arbejderen.dk/tema/cuba/">Cuba</a></li>
+<li id="menu-item-148890" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-148890"><a href="https://arbejderen.dk/om-dagbladet-arbejderen/">Om Arbejderen</a></li>
+<li id="menu-item-284895" class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-284895"><a href="https://arbejderen.dk/tema/bliv-aktiv/">Bliv aktiv</a></li>
+</ul>          </ul>
+
+          <!-- MOBILE NAV CONTENT -->
+          <ul class="navbar-nav mr-auto d-md-none mobile-nav">
+            <li class="nav-item sep-highlighted">
+              <span class="login-container">
+                <b>
+                  <a rel="nofollow" href="https://arbejderen.dk/log-ind/">Log ind</a>                                      eller
+                    <a href="https://abonnement.arbejderen.dk/" rel="nofollow">
+                      <b> køb abonnement</b>
+                    </a>
+                                  </b>
+              </span>
+            </li>
+            <form class="form-inline my-2 my-lg-0 mobile-seach" method="get" action="https://arbejderen.dk/">
+                <script async src="https://cse.google.com/cse.js?cx=012919273936202890892:4srqez4ztru"></script>
+          			<div class="gcse-search"></div>         
+            </form>
+            <li class="nav-item">
+      					<a data-toggle="collapse" href="#themes" role="button" aria-expanded="false">
+      						<div class="nav-item-flex-container">
+      							<h5>Temaer</h5>
+                    <i class="fa fa-angle-down" aria-hidden="true"></i>
+      						</div>
+      					</a>
+
+      					<div class="collapse multi-collapse" id="themes">
+      						<ul id="menu-temaer-1" class="nav navbar-nav"><li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-8940"><a href="https://arbejderen.dk/tema/magasinet-arbejderen/">Magasinet Arbejderen</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-318409"><a href="https://arbejderen.dk/tema/kv25/">KV25</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-238794"><a href="https://arbejderen.dk/tema/palaestina/">Palæstina</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-312117"><a href="https://arbejderen.dk/tema/eu-formandskab-2025/">EU-formandskab 2025</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-309953"><a href="https://arbejderen.dk/tema/usa-baser/">USA-baser</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-18"><a href="https://arbejderen.dk/tema/arbejderens-temaside-om-ghettolov-og-ghettolister/">Ghettolov</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-11007"><a href="https://arbejderen.dk/tema/klima/">Klima</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-78549"><a href="https://arbejderen.dk/tema/kina/">Kina</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-148891"><a href="https://arbejderen.dk/tema/cuba/">Cuba</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-148890"><a href="https://arbejderen.dk/om-dagbladet-arbejderen/">Om Arbejderen</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-284895"><a href="https://arbejderen.dk/tema/bliv-aktiv/">Bliv aktiv</a></li>
+</ul>      					</div>
+            </li>
+            <li class="nav-item">
+              <a data-toggle="collapse" href="#sections" role="button" aria-expanded="false">
+    						<div class="nav-item-flex-container">
+    							<h5>Sektioner</h5>
+                  <i class="fa fa-angle-down" aria-hidden="true"></i>
+    						</div>
+    					</a>
+
+    					<div class="collapse multi-collapse" id="sections">
+    						<ul id="menu-sektioner-1" class="footer-menu"><li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3466"><a href="https://arbejderen.dk/leder/">Arbejderen mener</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-25"><a href="https://arbejderen.dk/fagligt/">Fagligt</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-23"><a href="https://arbejderen.dk/indland/">Indland</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-26"><a href="https://arbejderen.dk/udland/">Udland</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-268"><a href="https://arbejderen.dk/kultur/">Kultur</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32"><a href="/kalender/">Kalender</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-34"><a href="/blog">Blogs</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-5849"><a href="https://arbejderen.dk/debat/">Debat</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-30854"><a href="https://arbejderen.dk/laeser-til-laeser/">Læser til Læser</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-27"><a href="https://arbejderen.dk/navne/">Navne</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-29"><a href="https://arbejderen.dk/historie/">Historie</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-30"><a href="https://arbejderen.dk/teori/">Teori</a></li>
+</ul>    					</div>
+            </li>
+
+            <li class="nav-item">
+              <a data-toggle="collapse" href="#contact" role="button" aria-expanded="false">
+                <div class="nav-item-flex-container">
+                  <h5>Kontakt</h5>
+                  <i class="fa fa-angle-down" aria-hidden="true"></i>
+                </div>
+              </a>
+
+              <div class="collapse multi-collapse" id="contact">
+                                  <ul>
+                                          <li><a href="mailto:redaktion@arbejderen.dk">redaktion@arbejderen.dk</a></li>
+                                          <li><a href="mailto:fagligt@arbejderen.dk">fagligt@arbejderen.dk</a></li>
+                                          <li><a href="mailto:indland@arbejderen.dk">indland@arbejderen.dk</a></li>
+                                          <li><a href="mailto:udland@arbejderen.dk">udland@arbejderen.dk</a></li>
+                                          <li><a href="mailto:kultur@arbejderen.dk">kultur@arbejderen.dk</a></li>
+                                          <li><a href="mailto:debat@arbejderen.dk">debat@arbejderen.dk</a></li>
+                                          <li><a href="mailto:kalender@arbejderen.dk">kalender@arbejderen.dk</a></li>
+                                          <li><a href="mailto:annoncer@arbejderen.dk">annoncer@arbejderen.dk</a></li>
+                                      </ul>
+                              </div>
+            </li>
+
+            <li class="nav-item">
+              <a data-toggle="collapse" href="#editors" role="button" aria-expanded="false">
+                <div class="nav-item-flex-container">
+                  <h5>Redaktion</h5>
+                  <i class="fa fa-angle-down" aria-hidden="true"></i>
+                </div>
+              </a>
+              <div class="collapse multi-collapse" id="editors">
+                <div class="footer-editors">
+                  <p>Frederiksborgvej 11, 1. sal<br />
+2400 København NV<br />
+Hverdage 11:00 &#8211; 15:00</p>
+<p>Tlf: 30 20 55 20<br />
+<a href="mailto:redaktion@arbejderen.dk">redaktion@arbejderen.dk</a></p>
+<p><strong>ABONNEMENT:</strong></p>
+<p>Tlf: 30 20 01 20</p>
+<p><a href="mailto:abo@arbejderen.dk">abo@arbejderen.dk</a></p>
+<p>Mobilepay: 34045<br />
+Reg.nr.: 8411<br />
+Kontonr.:4074402</p>
+                </div>
+              </div>
+            </li>
+
+            <li class="nav-item">
+              <a data-toggle="collapse" href="#support" role="button" aria-expanded="false">
+                <div class="nav-item-flex-container">
+                  <h5>Arbejderens støttefond</h5>
+                  <i class="fa fa-angle-down" aria-hidden="true"></i>
+                </div>
+              </a>
+              <div class="collapse multi-collapse" id="support">
+
+                <div class="footer-support">
+                  <p>Reg.nr.: 5361<br />
+Kontonr.: 249087<br />
+Mobilepay: 87278</p>
+<p>Ved udenlandske overførsler oplys også disse koder / For transfers abroad also use the Swift/Iban numbers:</p>
+<p>SWIFT-BIC: ALBADKKK<br />
+IBAN: DK0753610000249087</p>
+                </div>
+              </div>
+
+            </li>
+
+            <li class="nav-item">
+              <a href="https://arbejderen.dk/om-dagbladet-arbejderen">
+    						<div>
+    							<h5>Om Arbejderen</h5>
+    						</div>
+    					</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+	</div>
+	
+	
+	<div class="container-fluid header-container scroll-menu" style="display: none;">
+	    	    <header role="banner">
+		<div class="row row-with-vspace site-branding">
+		    <div class="col-md-3 col-lg-3 col-xl-2 site-title">
+			<div class="logo">
+        <a href="/">
+			    <img src="https://arbejderen.dk/wp-content/themes/Arbejderen/img/star_logo.png" />
+        </a>
+			</div>
+			<span class="section-menu" onclick="openNav()"><i class="fa fa-bars" aria-hidden="true"></i> Sektioner</span>
+			<div class="btn btn-primary btn-sm">
+			    <button onclick="SearchToggle()"><i class="fa fa-search" aria-hidden="true"></i></button>
+			</div>
+		    </div>
+		    <div class="col-md-7 col-lg-7 col-xl-8">
+
+          <ul class="navbar-nav mr-auto d-none d-md-flex desktop-nav">
+            <li class="nav-item">
+              Temaer:
+            </li>
+            <ul id="menu-temaer-2" class="nav navbar-nav"><li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-8940"><a href="https://arbejderen.dk/tema/magasinet-arbejderen/">Magasinet Arbejderen</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-318409"><a href="https://arbejderen.dk/tema/kv25/">KV25</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-238794"><a href="https://arbejderen.dk/tema/palaestina/">Palæstina</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-312117"><a href="https://arbejderen.dk/tema/eu-formandskab-2025/">EU-formandskab 2025</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-309953"><a href="https://arbejderen.dk/tema/usa-baser/">USA-baser</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-18"><a href="https://arbejderen.dk/tema/arbejderens-temaside-om-ghettolov-og-ghettolister/">Ghettolov</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-11007"><a href="https://arbejderen.dk/tema/klima/">Klima</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-78549"><a href="https://arbejderen.dk/tema/kina/">Kina</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-148891"><a href="https://arbejderen.dk/tema/cuba/">Cuba</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-148890"><a href="https://arbejderen.dk/om-dagbladet-arbejderen/">Om Arbejderen</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-284895"><a href="https://arbejderen.dk/tema/bliv-aktiv/">Bliv aktiv</a></li>
+</ul>          </ul>
+
+
+		    </div>
+		    <div class="col-md-2 page-header-top-right">
+                              <a href="https://abonnement.arbejderen.dk" rel="nofollow">
+                     <i class="fa fa-bell" aria-hidden="true"></i><span class="label"> Abonner</span>
+                </a>
+              			<span class="sep">|</span>
+            <i class="fa fa-lock" aria-hidden="true"></i><span class="label"> <a rel="nofollow" href="https://arbejderen.dk/log-ind/">Log ind</a></span>
+  		    </div>
+		</div><!--.site-branding-->
+	    </header>
+	    <div id="search-parent" style="display: none;">
+    		<span class="search-container">
+    		    <div class="search-menu">
+        			<div class="search-input">
+        			    <form role="search" method="get" class="search-form form" action="https://arbejderen.dk/">
+            				<label for="form-search-input" class="sr-only">Search for</label>
+            				<div class="input-group">
+                    <script async src="https://cse.google.com/cse.js?cx=012919273936202890892:4srqez4ztru"></script>
+          			    <div class="gcse-search"></div>  
+                    </div>
+        			    </form>
+        			</div>
+    		    </div>
+    		</span>
+	    </div>
+	</div>
+	
+
+	<div class="container page-container">
+	    <div id="content" class="row row-with-vspace site-content">
+<div class="col-md-12 content-area" id="main-column">
+    <main id="main" class="site-main" role="main">
+      <div class="row">
+          <div class="col-md-1"></div>
+          <div class="col-md-10">
+        		<span class="single_category_container  fagligt">
+        		    <a rel="prerender" href="https://arbejderen.dk/fagligt/">Fagligt</a>        		</span>
+        		<div class="kicker">EU-strid afgjort</div>
+        		<h1>Danmark taber i EU-strid om mindstelønsdirektiv</h1>
+        		<span class="manchet">EU's mindstelønsdirektiv opretholdes, og dommen går dermed Danmark imod. Nu skal afgørelsen nærlæses. </span>
+          </div>
+          <div class="col-md-1"></div>
+      </div>
+
+    	<div class="featured-image">
+    	    <picture class="main-pic">
+        		<source media="(min-width: 1366px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-e1762848160894-1350x750.png">
+        		<source media="(min-width: 1024px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-e1762848160894-1024x559.png">
+        		<source media="(min-width: 768px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-e1762848160894-300x164.png">
+        		<source media="(max-width: 480px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-e1762848160894-480x262.png">
+            <source media="(max-width: print)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-e1762848160894.png">
+        		<img src="https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-e1762848160894-1350x750.png" alt="">
+
+        		    <span class="featured-image-caption hide-mobile">
+                                      <p>Den store sal var tæt besat inden den endelig afgørelse om EU's mindstelønsdirektiv.</p>
+                  
+                          		    </span>
+    	    </picture>
+              	</div>
+
+
+    	<div class="row p0 utility-container">
+    	    <div class="col-6 left p0">
+        		        		<div class="comments-sidebar hide-mobile">
+        		            			<a href="https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/#kommentarer">
+        			    <i class="fa fa-comment" aria-hidden="true"></i> 0 kommentarer
+        			</a>
+        		            		</div>
+            <div class="hide-desktop show-mobile mobile-comments">
+
+                            <a href="https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/#kommentarer">
+                <span class="fa-stack">
+                  <i class="fa fa-comment fa-stack-2x"></i>
+                  <strong class="fa-stack-1x">0</strong>
+                </span>
+              </a>
+                          </div>
+            <span class="single-sep">|</span><i class="fa fa-heart" aria-hidden="true"></i><span class="hide-mobile"> Populær</span>
+    	    </div>
+    	    <div class="col-6 right p0">
+              <span class="hide-mobile">
+               <span class="single-sep">|</span><a onclick="pagePrint();return false;" href="#" target="_blank" rel="nofollow">Print artikel</a><span class="single-sep">|</span>
+             </span>
+               <span class="share-article">
+                 <span class="share-popup">
+                   <button onclick="SoMeToggle()">Del artikel <i class="fa fa-caret-down" aria-hidden="true"></i></button><br />
+                 </span>
+                 <div id="share-container" style="display: none;">
+                   <div class="col-md-12 p0">
+                     <a href="https://www.facebook.com/sharer/sharer.php?u=https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/" target="_blank" rel="nofollow">
+                       <i class="fa fa-facebook" aria-hidden="true"></i>
+                     </a>
+
+                     <a href="https://twitter.com/intent/tweet?text='Danmark taber i EU-strid om mindstelønsdirektiv'&amp;url='https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/'&amp;via=Arbejderen';" target="_blank" rel="nofollow">
+                       <i class="fa fa-twitter" aria-hidden="true"></i>
+                     </a>
+                     <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/" target="_blank" rel="nofollow">
+                       <i class="fa fa-linkedin" aria-hidden="true"></i>
+                     </a>
+                     <a class="sbtn s-mail" href="mailto:?subject=Arbejderen: Danmark taber i EU-strid om mindstelønsdirektiv&amp;body=Artiklen kan læses her: https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/">
+                       <i class="fa fa-envelope" aria-hidden="true"></i>
+                     </a>
+                   </div>
+                 </div>
+               </span>
+    	    </div>
+    	</div>
+    </div>
+    	<div class="col-md-12 two-columned-padding">
+
+
+        <div class="ad-magic-static wide">
+          <div class="g g-2"><div class="g-single a-242"><a class="gofollow" data-track="MjQyLDIsMSw2MA==" href="https://arbejderen.dk/tema/kv25/" target="_blank" rel="nofollow"><img src="https://arbejderen.dk/wp-content/banners/komregvalg2025.png" width="2958" height="556" srcset="https://arbejderen.dk/wp-content/banners/komregvalg2025.png 2958w, https://arbejderen.dk/wp-content/banners/komregvalg2025.png 2958w, https://arbejderen.dk/wp-content/banners/komregvalg2025.png 2958w, https://arbejderen.dk/wp-content/banners/komregvalg2025.png 2958w" sizes="(max-width: 480px) 2958px, (max-width: 960px) 2958px, (max-width: 1280px) 2958px, 1281px" /></a></div></div>        </div>
+
+          <!-- <div class="ad-magic">
+			      <h2>REKLAME</h2>
+    			</div> -->
+
+          <div class="col-md-12 p0">
+              <div class="author-container">
+                <div class="col-12 p0 left">
+                  <div class="author_meta_box row">
+                    
+                    
+                                          <div class="col-11 col-md-6 p0">
+                        <span class="author-name">noc@arbejderen.dk</span>
+                        <span class="post-date show-mobile">11. november 2025 | 10:27</span>
+                      </div>
+                      <div class="col-4 col-md-6 hide-mobile p0 right">
+                        <span class="post-date hide-mobile">11. november 2025 | 10:27</span>
+                      </div>
+                    
+                    
+                    
+                  </div>
+                </div>
+            </div>
+          </div>
+                    <div class="row single-post-container ">
+<div class="col-lg-8 col-12 p0">
+      	        
+<p>Tirsdag den 11. november 2025. </p>
+
+
+
+<p>Dommens dag, som fagbevægelsen har kaldt dagen, hvor EU-domstolen afgør, om EU&#8217;s mindstelønsdirektiv, som påstået af Danmark, er i strid med EU&#8217;s egen grundlov.</p>
+
+
+
+<p>Klokken nærmer sig 9.10, da EU-dommerne endelig indtager sæderne ved det halvrunde podie for enden af retssalen.</p>
+
+
+
+<p>Dommen går Danmark imod. EU-domstolen opretholder mindstelønsdirektivets grundlæggende bestemmelser, der kræver, at alle medlemslande skal indføre nationale mindstelønninger, der opfylder visse europæiske standarder. Danmark får dog medhold i, at EU ikke må gribe direkte&nbsp;ind i lønfastsættelsen eller organisationsretten.</p>
+
+
+
+<p>Det fremgår af en pressemeddelelse fra EU-domstolen.</p>
+
+
+
+<p>Dermed går afgørelsen stik imod anbefalingen fra EU-domstolens egen generaladvokat, der i januar måned anbefalede at annullere hele direktivet.</p>
+
+
+
+<p>&#8211; Nu skal afgørelsen lige nærlæses, før det er muligt at udtale sig mere præcist om konsekvenserne, men umiddelbart tænker jeg, at det er et spørgsmål om, hvor ødelæggende det her er for Danmark, siger Jakob Lykke, formand for 3F Esbjerg Transport, til Arbejderen.</p>
+
+
+
+<p>Fagforeningen i Esbjerg har allerede, inden EU’s mindstelønsdirektiv blev vedtaget i 2022, været indædte modstandere af direktivet.</p>
+
+
+
+<p>Marlene Vind, medlem af EU-parlamentet for Socialdemokratiet, udtaler ifølge Ritzau, at dommen giver en &#8220;vigtig optegning&#8221; af grænsen for, hvor langt EU kan gå i lønspørgsmål. Hun siger også, at det kræver nærmere gennemgang, før de fulde konsekvenser ligger fast.</p>
+
+
+
+<p>Byggefagenes Samvirke sammen med FH Hovedstaden inviterer til demonstration på Kultorvet tirsdag klokken 14:30 til 16:00.</p>
+
+
+
+<p>Her vil faglige talere og politikere helt sikkert komme nærmere ind på dommens konsekvenser for det danske arbejdsmarked, hvor løn og arbejdsforhold i dag bliver aftalt ved forhandlinger mellem fagbevægelsen og arbejdsgiverne og ikke bestemt ved lov. </p>
+
+
+
+<p>Henrik Juul Rasmussen, formand for Byggefagenes Samvirke og Rør- og Blikkenslagernes Fagforening i København, er dog heller ikke i tvivl om, hvad der vil ske, hvis folketingspolitikerne skal til at blande sig i løndannelse:</p>
+
+
+
+<p>&#8211; En lovbestemt mindsteløn vil undergrave værdien af de overenskomster, som arbejdsmarkedets parter forhandler. Samtidig giver det politikerne et farligt værktøj, som de kan misbruge i krisetider, eller når statskassen fattes penge&nbsp;– præcis som vi så det med afskaffelsen af store bededag.</p>
+
+
+
+<p>Under eftermiddagens demonstrationen taler: Henrik Juul Rasmussen, formand for Byggefagenes Samvirke, Per Clausen (Ø), Karsten Hønge (SF), Marianne Vind (A), Flemming Grønsund, næstformand FH, Jesper Ettrup Rasmussen, formand FH Nordjylland.</p>
+
+
+
+<p>Konferencier: Mikkel Andersen, formand FH Hovedstaden.</p>
+
+
+
+<p>Arbejderen følger op med reaktioner på EU-domstolens afgørelse.</p>
+
+
+<div class="read_also_block-container">
+  <div class="read_also_block">
+    <div class="row">
+      <div class="col-12 read_also_headline">
+        <h4>Læs også</h4>
+      </div>
+    </div>
+    <div class="row">
+      
+      <div class="col-md-5">
+                <picture>
+          <source media="(min-width: 1024px)" srcset="https://arbejderen.dk/wp-content/uploads/2022/10/LSO06297-280x240.jpg">
+          <source media="(min-width: 700px)" srcset="https://arbejderen.dk/wp-content/uploads/2022/10/LSO06297-280x240.jpg">
+          <source media="(max-width: 480px)" srcset="https://arbejderen.dk/wp-content/uploads/2022/10/LSO06297-480x320.jpg">
+          <source media="(max-width: print)" srcset="https://arbejderen.dk/wp-content/uploads/2022/10/LSO06297-480x320.jpg">
+          <a href="https://arbejderen.dk/fagligt/fagforeninger-goer-klar-til-at-modtage-eu-dom-om-mindsteloensdirektiv/">
+            <img decoding="async" src="https://arbejderen.dk/wp-content/uploads/2022/10/LSO06297-280x240.jpg" alt="">
+          </a>
+        </picture>
+      </div>
+
+      <div class="col-md-7">
+
+                    <span class="single_category_container">
+            Fagligt          </span>
+          <div class="kicker">Længe ventet dom</div>
+          <a href="https://arbejderen.dk/fagligt/fagforeninger-goer-klar-til-at-modtage-eu-dom-om-mindsteloensdirektiv/">
+            <h2>Fagforeninger gør klar til at modtage EU-dom om mindstelønsdirektiv</h2>
+          </a>
+      </div>
+    
+    </div>
+  </div>
+</div>
+                                  <div class="support-paper row" x-data="{ flyout : false }">
+                    <b>Kan du lide, hvad du læser?</b>
+                    <p>Det koster penge at lave progressiv journalistik. Kun med din støtte kan Arbejderen fortsat udgive frit tilgængeligt journalistisk indhold af høj kvalitet.</p>
+                    <div class="row p0">
+                      <div class="col-12 col-md-6">
+                      <div class="abbo-btn">
+                        <a href="https://abonnement.arbejderen.dk" rel="nofollow"><i class="fa fa-bell" aria-hidden="true"></i> Abonner                        </a>
+                      </div>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                      <div @click="flyout = !flyout" class="support-btn">
+                        <a rel="nofollow">Støt</a>
+                      </div>
+                    </div>
+
+                    <div class="col-12 support-flyout" x-show.transition="flyout">
+                      <p>Det er ikke gratis at levere nyheder og baggrund
+                      med et klart, progressivt verdenssyn. Hjælp
+                      Arbejderen med fortsat at levere gedigen rød
+                      journalistik:</p>
+                      <p><b>MobilePay: 87278</b></p>
+                      <p><b><a href="https://abonnement.arbejderen.dk/">Abonnér</a></b></p>
+                    </div>
+                  </div>
+                  </div>
+                      	    </div>
+                  	    <div class="col-md-12 col-lg-4 article-sidebar">
+
+              
+              
+              
+                            <!-- <div class="ad-magic">
+                  <h2>REKLAME</h2>
+              </div> -->
+              <div class="ad-magic-static tiny">
+                <div class="g g-3"><div class="g-single a-235"><a class="gofollow" data-track="MjM1LDMsMSw2MA==" href="https://kommunister.dk/" target="_blank" rel="nofollow"><img src="https://arbejderen.dk/wp-content/banners/detkompartimanifestkvadratannoikkenyhed.png" width="487" height="487" srcset="https://arbejderen.dk/wp-content/banners/detkompartimanifestkvadratannoikkenyhed.png 487w, https://arbejderen.dk/wp-content/banners/detkompartimanifestkvadratannoikkenyhed.png 487w, https://arbejderen.dk/wp-content/banners/detkompartimanifestkvadratannoikkenyhed.png 487w, https://arbejderen.dk/wp-content/banners/detkompartimanifestkvadratannoikkenyhed.png 487w" sizes="(max-width: 480px) 487px, (max-width: 960px) 487px, (max-width: 1280px) 487px, 1281px" /></a></div></div>              </div>
+
+                                                                                 <div class="founding-container" x-data="{ flyout : false }">
+                                                            
+                    <h2 class="sidebar-title">Hjælp med til at finansiere Arbejderen </h2>
+                    <div class="progress">
+                        <div class="progress-bar" role="progressbar" aria-valuenow="73.203466666667"
+                       aria-valuemin="0" aria-valuemax="100" style="width:73.203466666667%"></div>
+                    </div>
+                    <div class="center">
+                      73% af 750.000 DKK<br>
+                      <strong>549.026 DKK nået totalt</strong>
+                      <a>
+                        <div @click="flyout = !flyout" class="support-btn">STØT</div>
+                      </a>
+                    </div>
+                    <div class="col-12 support-flyout" x-show.transition="flyout">
+                      <p>Det er ikke gratis at levere nyheder og baggrund
+                      med et klart, progressivt verdenssyn. Hjælp
+                      Arbejderen med fortsat at levere gedigen rød
+                      journalistik:</p>
+                      <p><b>MobilePay: 87278</b></p>
+                      <p><b><a href="https://abonnement.arbejderen.dk/">Abonnér</a></b></p>
+                    </div>
+                  </div>
+                              
+
+      	    </div>
+              	     </div>
+    </div>
+
+    <div class="col-md-12">
+      <div class="more-social p0">
+        <a href="https://www.facebook.com/sharer/sharer.php?u=https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/" target="_blank" rel="nofollow">
+          <i class="fa fa-facebook" aria-hidden="true"></i>
+        </a>
+
+        <a href="https://twitter.com/intent/tweet?text='Danmark taber i EU-strid om mindstelønsdirektiv'&amp;url='https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/'&amp;via=Arbejderen';" target="_blank" rel="nofollow">
+          <i class="fa fa-twitter" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/" target="_blank" rel="nofollow">
+          <i class="fa fa-linkedin" aria-hidden="true"></i>
+        </a>
+        <a class="sbtn s-mail" href="mailto:?subject=Arbejderen: Danmark taber i EU-strid om mindstelønsdirektiv&amp;body=Artiklen kan læses her: https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/">
+          <i class="fa fa-envelope" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+
+
+
+        <div class="col-md-12 related-posts">
+      <div class="col-md-1"></div>
+      <div class="col-md-10">
+        <span class="relatered-headline">
+          <h2>Relateret</h2>
+        </span>
+        <div class="col-md-12 p0">
+    					                <div class="row p0 single-related-post-container">
+                  <div class="col-md-3 col-4 p0">
+                    <a href="https://arbejderen.dk/teori/mere-fokus-paa-interesser-og-foelelser/" rel="nofollow">
+                      <img width="280" height="240" src="https://arbejderen.dk/wp-content/uploads/2025/11/colonne-vendome-a-terre-2-braquehais-e1762780560383-280x240.jpg" class="attachment-related-front size-related-front wp-post-image" alt="" decoding="async" fetchpriority="high" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/colonne-vendome-a-terre-2-braquehais-e1762780560383-280x240.jpg 280w, https://arbejderen.dk/wp-content/uploads/2025/11/colonne-vendome-a-terre-2-braquehais-e1762780560383-278x238.jpg 278w" sizes="(max-width: 280px) 100vw, 280px" />                    </a>
+                  </div>
+                  <div class="col-md-9 col-8">
+                    <span class="single_category_container  teori">
+                        <a rel="prerender" href="https://arbejderen.dk/teori/">Teori</a>                    </span>
+                    <a href="https://arbejderen.dk/teori/mere-fokus-paa-interesser-og-foelelser/" rel="nofollow">
+                  	   <div class="kicker">Analyse</div>
+                    </a>
+                    <a href="https://arbejderen.dk/teori/mere-fokus-paa-interesser-og-foelelser/" rel="nofollow">
+                        <h2>Mere fokus på interesser og følelser</h2>
+                    </a>
+                  		                		                    			    <i class="fa fa-comment" aria-hidden="true"></i> 0 kommentarer
+                		                      </div>
+                </div>
+		                        <div class="row p0 single-related-post-container">
+                  <div class="col-md-3 col-4 p0">
+                    <a href="https://arbejderen.dk/fagligt/hvor-mange-er-egentlig-omfattet-af-en-overenskomst/" rel="nofollow">
+                      <img width="280" height="240" src="https://arbejderen.dk/wp-content/uploads/2025/01/473739623_9184012834978958_5924581889960588124_n-280x240.jpg" class="attachment-related-front size-related-front wp-post-image" alt="" decoding="async" srcset="https://arbejderen.dk/wp-content/uploads/2025/01/473739623_9184012834978958_5924581889960588124_n-280x240.jpg 280w, https://arbejderen.dk/wp-content/uploads/2025/01/473739623_9184012834978958_5924581889960588124_n-278x238.jpg 278w, https://arbejderen.dk/wp-content/uploads/2025/01/473739623_9184012834978958_5924581889960588124_n-556x476.jpg 556w" sizes="(max-width: 280px) 100vw, 280px" />                    </a>
+                  </div>
+                  <div class="col-md-9 col-8">
+                    <span class="single_category_container  fagligt">
+                        <a rel="prerender" href="https://arbejderen.dk/fagligt/">Fagligt</a>                    </span>
+                    <a href="https://arbejderen.dk/fagligt/hvor-mange-er-egentlig-omfattet-af-en-overenskomst/" rel="nofollow">
+                  	   <div class="kicker">Nyhedskommentar</div>
+                    </a>
+                    <a href="https://arbejderen.dk/fagligt/hvor-mange-er-egentlig-omfattet-af-en-overenskomst/" rel="nofollow">
+                        <h2>Hvor mange er egentlig omfattet af en overenskomst?</h2>
+                    </a>
+                  		                		                    			    <i class="fa fa-comment" aria-hidden="true"></i> 0 kommentarer
+                		                      </div>
+                </div>
+		                        <div class="row p0 single-related-post-container">
+                  <div class="col-md-3 col-4 p0">
+                    <a href="https://arbejderen.dk/fagligt/fagforeninger-goer-klar-til-at-modtage-eu-dom-om-mindsteloensdirektiv/" rel="nofollow">
+                      <img width="280" height="240" src="https://arbejderen.dk/wp-content/uploads/2022/10/LSO06297-280x240.jpg" class="attachment-related-front size-related-front wp-post-image" alt="" decoding="async" srcset="https://arbejderen.dk/wp-content/uploads/2022/10/LSO06297-280x240.jpg 280w, https://arbejderen.dk/wp-content/uploads/2022/10/LSO06297-278x238.jpg 278w, https://arbejderen.dk/wp-content/uploads/2022/10/LSO06297-556x476.jpg 556w" sizes="(max-width: 280px) 100vw, 280px" />                    </a>
+                  </div>
+                  <div class="col-md-9 col-8">
+                    <span class="single_category_container  fagligt">
+                        <a rel="prerender" href="https://arbejderen.dk/fagligt/">Fagligt</a>                    </span>
+                    <a href="https://arbejderen.dk/fagligt/fagforeninger-goer-klar-til-at-modtage-eu-dom-om-mindsteloensdirektiv/" rel="nofollow">
+                  	   <div class="kicker">Længe ventet dom</div>
+                    </a>
+                    <a href="https://arbejderen.dk/fagligt/fagforeninger-goer-klar-til-at-modtage-eu-dom-om-mindsteloensdirektiv/" rel="nofollow">
+                        <h2>Fagforeninger gør klar til at modtage EU-dom om mindstelønsdirektiv</h2>
+                    </a>
+                  		                		                    			    <i class="fa fa-comment" aria-hidden="true"></i> 0 kommentarer
+                		                      </div>
+                </div>
+		            				</div>
+      </div>
+      <div class="col-md-1"></div>
+    </div>
+    
+          	<div class="col-md-12 comments-container">
+    	    <div class="col-md-12">
+            <div id="kommentarer" x-data="{ open : true }" class="comments-area">
+
+	
+	
+	
+		<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Skriv et svar <small><a rel="nofollow" id="cancel-comment-reply-link" href="/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv#respond" style="display:none;">Annuller svar</a></small></h3><p class="must-log-in">Du skal være <a href="https://arbejderen.dk/log-ind/?redirect_to=https%3A%2F%2Farbejderen.dk%2Ffagligt%2Fdanmark-taber-i-eu-strid-om-mindsteloensdirektiv%2F">logget ind</a> for at skrive en kommentar.</p>	</div><!-- #respond -->
+	
+</div><!-- #comments -->
+            <span class="requirement-text">Du skal være betalende abonnent for at kommentere.</span>
+    	    </div>
+    	</div>
+            <div class="col-md-12 frontpage-articles-container">
+        <div class="col-md-12">
+          <!-- <div class="ad-magic">
+            <h2>REKLAME</h2>
+          </div> -->
+          <div class="ad-magic-static wide">
+            <div class="g g-2"><div class="g-single a-242"><a class="gofollow" data-track="MjQyLDIsMSw2MA==" href="https://arbejderen.dk/tema/kv25/" target="_blank" rel="nofollow"><img src="https://arbejderen.dk/wp-content/banners/komregvalg2025.png" width="2958" height="556" srcset="https://arbejderen.dk/wp-content/banners/komregvalg2025.png 2958w, https://arbejderen.dk/wp-content/banners/komregvalg2025.png 2958w, https://arbejderen.dk/wp-content/banners/komregvalg2025.png 2958w, https://arbejderen.dk/wp-content/banners/komregvalg2025.png 2958w" sizes="(max-width: 480px) 2958px, (max-width: 960px) 2958px, (max-width: 1280px) 2958px, 1281px" /></a></div></div>          </div>
+          &zwnj;<span style="opacity: 0">.</span>
+          <div class="five-new">
+            
+            <div class="row">  <div class="col-12 p0 new-post">
+
+    <div class="new-post-thumb">
+      <a href="https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/">
+        <picture>
+          <source media="(min-width: 1921px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-2308x1192.png">
+          <source media="(max-width: 1920px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-e1762848160894-1154x596.png">
+          <source media="(max-width: 480px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-e1762848160894-292x228.png">
+          <source media="(max-width: print)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-e1762848160894-1154x596.png">
+          <img class="col-12 p0" src="https://arbejderen.dk/wp-content/uploads/2025/11/skaermbillede-2025-11-11-kl--09-00-40-e1762848160894-1154x596.png" alt="">
+        </picture>
+      </a>
+    </div>
+
+    <div class="new-post-text">
+      <span class="single_category_container  fagligt">
+        <a rel="prerender" href="https://arbejderen.dk/fagligt/">Fagligt</a>      </span>
+
+      <div class="kicker">EU-strid afgjort</div>
+
+      <a href="https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/" rel="nofollow">
+        <h2>Danmark taber i EU-strid om mindstelønsdirektiv</h2>
+      </a>
+
+            <div class="comments-sidebar">
+                  <a href="https://arbejderen.dk/fagligt/danmark-taber-i-eu-strid-om-mindsteloensdirektiv/#kommentarer">
+            <i class="fa fa-comment" aria-hidden="true"></i> 0 kommentarer
+        </a>
+                </div>
+    </div>
+
+  </div>
+</div>
+          
+            <div class="row">  <div class="col-12 col-md-7 p0 new-post">
+
+    <div class="new-post-thumb">
+      <a href="https://arbejderen.dk/udland/ukrainske-fascister-i-azov-er-blevet-vestens-vaabenbroedre/">
+        <picture>
+          <source media="(min-width: 1921px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/2048px-2019-08-24-kyiv-march-polk-azov-1390x1062.jpg">
+          <source media="(max-width: 1920px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/2048px-2019-08-24-kyiv-march-polk-azov-695x531.jpg">
+          <source media="(max-width: 480px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/2048px-2019-08-24-kyiv-march-polk-azov-292x119.jpg">
+          <source media="(max-width: print)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/2048px-2019-08-24-kyiv-march-polk-azov-695x531.jpg">
+          <img class="col-12 p0" src="https://arbejderen.dk/wp-content/uploads/2025/11/2048px-2019-08-24-kyiv-march-polk-azov-695x531.jpg" alt="">
+        </picture>
+      </a>
+    </div>
+
+    <div class="new-post-text">
+      <span class="single_category_container  udland">
+        <a rel="prerender" href="https://arbejderen.dk/udland/">Udland</a>      </span>
+
+      <div class="kicker">Kommentar</div>
+
+      <a href="https://arbejderen.dk/udland/ukrainske-fascister-i-azov-er-blevet-vestens-vaabenbroedre/" rel="nofollow">
+        <h2>Ukrainske fascister i Azov er blevet Vestens våbenbrødre</h2>
+      </a>
+
+            <div class="comments-sidebar">
+                  <a href="https://arbejderen.dk/udland/ukrainske-fascister-i-azov-er-blevet-vestens-vaabenbroedre/#kommentarer">
+            <i class="fa fa-comment" aria-hidden="true"></i> 0 kommentarer
+        </a>
+                </div>
+
+    </div>
+
+  </div>
+
+          
+            <div class="col-12 col-md-5 p0 new-post">
+
+  <div class="row">
+
+    <div class="new-post-thumb col-12 p0">
+      <a href="https://arbejderen.dk/teori/mere-fokus-paa-interesser-og-foelelser/">
+        <picture>
+          <source media="(min-width: 1921px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/colonne-vendome-a-terre-2-braquehais-e1762780560383-640x443.jpg">
+          <source media="(max-width: 1920px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/colonne-vendome-a-terre-2-braquehais-e1762780560383-417x431.jpg">
+          <source media="(max-width: 480px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/colonne-vendome-a-terre-2-braquehais-e1762780560383-110x209.jpg">
+          <source media="(max-width: print)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/colonne-vendome-a-terre-2-braquehais-e1762780560383-417x431.jpg">
+          <img class="col-12 p0" src="https://arbejderen.dk/wp-content/uploads/2025/11/colonne-vendome-a-terre-2-braquehais-e1762780560383-110x209.jpg" alt="">
+        </picture>
+      </a>
+    </div>
+
+
+    <div class="new-post-text col-12">
+      <span class="single_category_container  teori">
+        <a rel="prerender" href="https://arbejderen.dk/teori/">Teori</a>      </span>
+
+      <div class="kicker">Analyse</div>
+
+      <a href="https://arbejderen.dk/teori/mere-fokus-paa-interesser-og-foelelser/"><h2>Mere fokus på interesser og følelser</h2></a>
+
+            <div class="comments-sidebar">
+                  <a href="https://arbejderen.dk/teori/mere-fokus-paa-interesser-og-foelelser/#kommentarer">
+            <i class="fa fa-comment" aria-hidden="true"></i> 0 kommentarer
+        </a>
+                </div>
+    </div>
+
+  </div>
+
+</div>
+</div>
+          
+            <div class="row"><div class="col-12 col-md-5 p0 new-post">
+
+  <div class="row">
+
+    <div class="new-post-thumb col-12 p0">
+      <a href="https://arbejderen.dk/debat/fond-giver-millionbeloeb-til-nye-solcelletage/">
+        <picture>
+          <source media="(min-width: 1921px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/img-7609-beskaaret-834x862.jpg">
+          <source media="(max-width: 1920px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/img-7609-beskaaret-417x431.jpg">
+          <source media="(max-width: 480px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/img-7609-beskaaret-110x209.jpg">
+          <source media="(max-width: print)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/img-7609-beskaaret-417x431.jpg">
+          <img class="col-12 p0" src="https://arbejderen.dk/wp-content/uploads/2025/11/img-7609-beskaaret.jpg" alt="">
+        </picture>
+      </a>
+    </div>
+
+
+    <div class="new-post-text col-12 p0">
+      <span class="single_category_container  debat">
+        <a rel="prerender" href="https://arbejderen.dk/debat/">Debat</a>      </span>
+
+      <div class="kicker">Læserbrev</div>
+
+      <a href="https://arbejderen.dk/debat/fond-giver-millionbeloeb-til-nye-solcelletage/"><h2>Fond giver millionbeløb til nye solcelletage</h2></a>
+
+            <div class="comments-sidebar">
+                  <a href="https://arbejderen.dk/debat/fond-giver-millionbeloeb-til-nye-solcelletage/#kommentarer">
+            <i class="fa fa-comment" aria-hidden="true"></i> 0 kommentarer
+        </a>
+                </div>
+    </div>
+
+  </div>
+
+</div>
+
+          
+            <div class="col-12 col-md-7 p0 new-post">
+
+  <a href="https://arbejderen.dk/debat/kommunistisk-parti-vi-skal-tage-kontrollen-over-koebenhavn-tilbage/">
+    <picture>
+      <source media="(min-width: 1921px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/20240715-210100-4-1920x1280web-1390x1062.jpg">
+      <source media="(max-width: 1920px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/20240715-210100-4-1920x1280web-695x531.jpg">
+      <source media="(max-width: 480px)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/20240715-210100-4-1920x1280web-292x119.jpg">
+      <source media="(max-width: print)" srcset="https://arbejderen.dk/wp-content/uploads/2025/11/20240715-210100-4-1920x1280web-695x531.jpg">
+      <img class="col-12 p0" src="https://arbejderen.dk/wp-content/uploads/2025/11/20240715-210100-4-1920x1280web-695x531.jpg" alt="">
+    </picture>
+  </a>
+
+  <span class="single_category_container  debat">
+    <a rel="prerender" href="https://arbejderen.dk/debat/">Debat</a>  </span>
+
+  <div class="kicker">Læserbrev</div>
+
+  <a href="https://arbejderen.dk/debat/kommunistisk-parti-vi-skal-tage-kontrollen-over-koebenhavn-tilbage/" rel="nofollow">
+    <h2>Kommunistisk Parti: Vi skal tage kontrollen over København tilbage</h2>
+  </a>
+
+    <div class="comments-sidebar">
+          <a href="https://arbejderen.dk/debat/kommunistisk-parti-vi-skal-tage-kontrollen-over-koebenhavn-tilbage/#kommentarer">
+        <i class="fa fa-comment" aria-hidden="true"></i> 0 kommentarer
+    </a>
+        </div>
+
+</div>
+</div>
+                              </div>
+        </div>
+      </div>
+    </main>
+</div>
+<script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <div
+  class="support-popup-data hidden-popup"
+  x-data="supportPopup"
+  x-init="thisState">
+    <div
+    class="support-popup popup"
+    x-show="shown">
+
+      <div class="container support-container">
+
+        <div
+        class="close"
+        @click="hidePopup()"
+        >
+          <i class="fa fa-times-circle" aria-hidden="true"></i>
+        </div>
+
+        <div class="popup-header">
+          STØT ARBEJDEREN        </div>
+
+        <div class="popup-content">
+          Det koster penge at lave progressiv journalistik. Du kan være med til at sikre, at Arbejderen fortsat kan udgive frit tilgængeligt journalistisk indhold af høj kvalitet.
+Bliv abonnent eller overfør et støttebeløb.        </div>
+
+        <div class="popup-actions">
+          <div class="abbo-btn">
+            <a href="https://abonnement.arbejderen.dk/" rel="nofollow">
+              <i class="fa fa-bell" aria-hidden="true"></i>
+              Abonnér
+            </a>
+          </div>
+
+          <span x-data="{ shown : false, ... }">
+            <div class="support-btn" @click="shown = !shown">
+              <a rel="nofollow" x-show="! shown">Støt</a>
+              <span class="support-content" x-show="shown">
+                <span>MobilePay:<br>87278</span>
+              </span>
+            </div>
+          </span>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+<!-- Fix for mobile pop up window, replacing supportPopup in main -->
+<script>
+  // document.addEventListener('alpine:init', () => {
+  //   Alpine.data('supportPopup', () => ({
+  //     shown: true,
+  //     status: true,
+  //     hidePopup() {
+  //       sessionStorage.setItem('supportPopupHidden', 'true');
+  //       this.shown = false;
+  //       return this.shown;
+  //     },
+  //     thisState() {
+  //       state = sessionStorage.getItem('supportPopupHidden');
+  //       this.shown = false;
+  //       if(state) {
+  //         this.shown = false;
+  //       } else {
+  //         this.shown = true;
+  //       }
+  //       return this.state;
+  //     }
+  //   }))
+  // })
+  document.addEventListener('alpine:init', () => {
+    Alpine.data('supportPopup', () => ({
+      shown: false,
+      hidePopup() {
+        sessionStorage.setItem('supportPopupHidden', 'true');
+        this.shown = false;
+      },
+      thisState() {
+        this.shown = !sessionStorage.getItem('supportPopupHidden');
+        if (this.shown) {
+          this.$nextTick(() => { this.$el.classList.remove('hidden-popup'); });
+        }
+      }
+    }))
+  })
+</script>
+			</div><!--.site-content-->
+		</div><!--.container page-container-->
+		<!--wordpress footer-->
+				<div class="container-fluid footer-container hide-mobile">
+			<div class="row">
+			<div class="col-md-9 p0 left-content">
+				<div class="row logo-row">
+				<div class="col-md-7 p0 logo">
+					<object data="https://arbejderen.dk/wp-content/themes/Arbejderen/img/logo.svg" type="image/svg+xml">
+						<img src="https://arbejderen.dk/wp-content/themes/Arbejderen/img/arbejderen_logo_red.png" alt="Arbejderens logo" />
+					</object>
+				</div>
+
+				<div class="col-md-5 p0 footer-interaction-buttons">
+					<div class="abbo-btn">
+						<a href="https://abonnement.arbejderen.dk" rel="nofollow"><i class="fa fa-bell" aria-hidden="true"></i> Abonner						</a>
+					</div>
+
+					<div class="footer-btn">
+						<a href="https://arbejderen.dk/om-dagbladet-arbejderen" rel="nofollow">Om Arbejderen</a>
+					</div>
+				</div>
+				<hr>
+			</div>
+			<div class="row">
+				<div class="col-heigt row">
+					<div class="col-md-3 p0 footer-sections">
+						<h5>Sektioner</h5>
+						<ul id="menu-sektioner-2" class="footer-menu"><li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3466"><a href="https://arbejderen.dk/leder/">Arbejderen mener</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-25"><a href="https://arbejderen.dk/fagligt/">Fagligt</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-23"><a href="https://arbejderen.dk/indland/">Indland</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-26"><a href="https://arbejderen.dk/udland/">Udland</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-268"><a href="https://arbejderen.dk/kultur/">Kultur</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32"><a href="/kalender/">Kalender</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-34"><a href="/blog">Blogs</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-5849"><a href="https://arbejderen.dk/debat/">Debat</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-30854"><a href="https://arbejderen.dk/laeser-til-laeser/">Læser til Læser</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-27"><a href="https://arbejderen.dk/navne/">Navne</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-29"><a href="https://arbejderen.dk/historie/">Historie</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-30"><a href="https://arbejderen.dk/teori/">Teori</a></li>
+</ul>						<hr>
+						<div class="col-md-12 pressenaevnet p0">
+							<a target="_blank" href="https://www.pressenaevnet.dk/">
+								<img src="https://arbejderen.dk/wp-content/uploads/2020/06/pn_logo.jpg" alt='Pressenævnets logo'>
+							</a>
+						</div>
+					</div>
+
+					<div class="col-md-3 p0 footer-contact">
+						<h5>Kontakt</h5>
+													<ul>
+																	<li><a href="mailto:redaktion@arbejderen.dk">redaktion@arbejderen.dk</a></li>
+																	<li><a href="mailto:fagligt@arbejderen.dk">fagligt@arbejderen.dk</a></li>
+																	<li><a href="mailto:indland@arbejderen.dk">indland@arbejderen.dk</a></li>
+																	<li><a href="mailto:udland@arbejderen.dk">udland@arbejderen.dk</a></li>
+																	<li><a href="mailto:kultur@arbejderen.dk">kultur@arbejderen.dk</a></li>
+																	<li><a href="mailto:debat@arbejderen.dk">debat@arbejderen.dk</a></li>
+																	<li><a href="mailto:kalender@arbejderen.dk">kalender@arbejderen.dk</a></li>
+																	<li><a href="mailto:annoncer@arbejderen.dk">annoncer@arbejderen.dk</a></li>
+															</ul>
+											</div>
+					<div class="col-md-3 p0">
+						<h5>Redaktion</h5>
+						<div class="footer-editors">
+							<p>Frederiksborgvej 11, 1. sal<br />
+2400 København NV<br />
+Hverdage 11:00 &#8211; 15:00</p>
+<p>Tlf: 30 20 55 20<br />
+<a href="mailto:redaktion@arbejderen.dk">redaktion@arbejderen.dk</a></p>
+<p><strong>ABONNEMENT:</strong></p>
+<p>Tlf: 30 20 01 20</p>
+<p><a href="mailto:abo@arbejderen.dk">abo@arbejderen.dk</a></p>
+<p>Mobilepay: 34045<br />
+Reg.nr.: 8411<br />
+Kontonr.:4074402</p>
+						</div>
+
+						<h5 class="support">Arbejderens støttefond</h5>
+						<div class="footer-support">
+							<p>Reg.nr.: 5361<br />
+Kontonr.: 249087<br />
+Mobilepay: 87278</p>
+<p>Ved udenlandske overførsler oplys også disse koder / For transfers abroad also use the Swift/Iban numbers:</p>
+<p>SWIFT-BIC: ALBADKKK<br />
+IBAN: DK0753610000249087</p>
+						</div>
+					</div>
+					<div class="col-md-3 p0">
+						<h5>Ansvarshavende redaktør</h5>
+						<div class="footer-support">
+							<p>Ansvarshavende redaktør:<br />
+Marc B. Sanganee<br />
+mbs@arbejderen.dk</p>
+<p>Arbejderen udgives af:<br />
+Kommunistisk Parti<br />
+Frederiksborgvej 11, 1. sal<br />
+2400 København NV</p>
+<p><a href="mailto:info@kommunister.dk">info@kommunister.dk</a><br />
+<a href="https://www.kommunister.dk">www.kommunister.dk</a></p>
+<p><a href="https://arbejderen.dk/cookies/">Cookies</a></p>
+						</div>
+						<br>
+						<div class="copyright">
+							Copyright © 2020 All Rights Reserved - Dagbladet Arbejderen
+							<br><br>
+							Webdesign og daglig drift: <a rel="nofollow" target="_blank" href="https://tetrabit.coop">tetrabit.coop</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+			<div class="col-md-3 p0 footer-some">
+				<h5>Følg arbejderen</h5>
+				<hr>
+				<h5>MERE</h5>
+				<a href="https://soundcloud.com/arbejderen" target="_blank" rel="nofollow">
+					<span class="fa-stack fa-lg">
+						<i class="fa fa-circle fa-stack-2x"></i>
+						<i class="fa fa-soundcloud fa-stack-1x fa-inverse"></i>
+					</span>	<span class="hide-tablet">Soundcloud</span>
+				</a><span class="sep">|</span><a href="https://arbejderen.dk/rss" target="_blank" rel="nofollow"><i class="fa fa-rss" aria-hidden="true"></i><span class="hide-tablet"> RSS FEEDS</span></a><span class="sep">|</span><a href="https://www.facebook.com/arbejderen/" target="_blank" rel="nofollow"><i class="fa fa-facebook" aria-hidden="true"></i></a><span class="sep">|</span><a href="https://twitter.com/arbejderen" target="_blank" rel="nofollow"><i class="fa fa-twitter" aria-hidden="true"></i></a><span class="sep">|</span><a href="https://www.instagram.com/arbejderen/" target="_blank" rel="nofollow"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+			</div>
+	</div>
+</div>
+		
+
+				<div class="container-fluid footer-container show-mobile mobile-version">
+			<div class="col-md-9 p0 left-content">
+				<div class="col-md-8 col-12 p0 logo">
+					<object data="https://arbejderen.dk/wp-content/themes/Arbejderen/img/logo.svg" type="image/svg+xml">
+						<img src="https://arbejderen.dk/wp-content/themes/Arbejderen/img/arbejderen_logo_red.png" alt="Arbejderens logo" />
+					</object>
+				</div>
+
+				<div class="col-md-3 col-12 p0 footer-sections">
+					<a class="btn btn-toggle-footer" data-toggle="collapse" href="#themes" role="button" aria-expanded="false">
+						<div class="col-10 p0">
+							<h5>Temaer</h5>
+						</div>
+						<i class="fa fa-angle-down col-2 p0" aria-hidden="true"></i>
+					</a>
+
+					<div class="collapse multi-collapse" id="themes">
+						<ul id="menu-temaer-3" class="nav navbar-nav"><li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-8940"><a href="https://arbejderen.dk/tema/magasinet-arbejderen/">Magasinet Arbejderen</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-318409"><a href="https://arbejderen.dk/tema/kv25/">KV25</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-238794"><a href="https://arbejderen.dk/tema/palaestina/">Palæstina</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-312117"><a href="https://arbejderen.dk/tema/eu-formandskab-2025/">EU-formandskab 2025</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-309953"><a href="https://arbejderen.dk/tema/usa-baser/">USA-baser</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-18"><a href="https://arbejderen.dk/tema/arbejderens-temaside-om-ghettolov-og-ghettolister/">Ghettolov</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-11007"><a href="https://arbejderen.dk/tema/klima/">Klima</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-78549"><a href="https://arbejderen.dk/tema/kina/">Kina</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-148891"><a href="https://arbejderen.dk/tema/cuba/">Cuba</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-148890"><a href="https://arbejderen.dk/om-dagbladet-arbejderen/">Om Arbejderen</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-post_tag menu-item-284895"><a href="https://arbejderen.dk/tema/bliv-aktiv/">Bliv aktiv</a></li>
+</ul>					</div>
+
+					<a class="btn btn-toggle-footer" data-toggle="collapse" href="#sections" role="button" aria-expanded="false">
+						<div class="col-10 p0">
+							<h5>Sektioner</h5>
+						</div>
+							<i class="fa fa-angle-down col-2" aria-hidden="true"></i>
+					</a>
+
+					<div class="collapse multi-collapse" id="sections">
+						<ul id="menu-sektioner-3" class="footer-menu"><li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-3466"><a href="https://arbejderen.dk/leder/">Arbejderen mener</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-25"><a href="https://arbejderen.dk/fagligt/">Fagligt</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-23"><a href="https://arbejderen.dk/indland/">Indland</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-26"><a href="https://arbejderen.dk/udland/">Udland</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-268"><a href="https://arbejderen.dk/kultur/">Kultur</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32"><a href="/kalender/">Kalender</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-34"><a href="/blog">Blogs</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-5849"><a href="https://arbejderen.dk/debat/">Debat</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-30854"><a href="https://arbejderen.dk/laeser-til-laeser/">Læser til Læser</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-27"><a href="https://arbejderen.dk/navne/">Navne</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-29"><a href="https://arbejderen.dk/historie/">Historie</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-30"><a href="https://arbejderen.dk/teori/">Teori</a></li>
+</ul>					</div>
+
+				</div>
+
+				<div class="col-md-3 p0 footer-contact">
+					<a class="btn btn-toggle-footer" data-toggle="collapse" href="#contact" role="button" aria-expanded="false">
+						<div class="col-10 p0">
+							<h5>Kontakt</h5>
+						</div>
+							<i class="fa fa-angle-down col-2" aria-hidden="true"></i>
+					</a>
+
+					<div class="collapse multi-collapse" id="contact">
+													<ul>
+																	<li><a href="mailto:redaktion@arbejderen.dk">redaktion@arbejderen.dk</a></li>
+																	<li><a href="mailto:fagligt@arbejderen.dk">fagligt@arbejderen.dk</a></li>
+																	<li><a href="mailto:indland@arbejderen.dk">indland@arbejderen.dk</a></li>
+																	<li><a href="mailto:udland@arbejderen.dk">udland@arbejderen.dk</a></li>
+																	<li><a href="mailto:kultur@arbejderen.dk">kultur@arbejderen.dk</a></li>
+																	<li><a href="mailto:debat@arbejderen.dk">debat@arbejderen.dk</a></li>
+																	<li><a href="mailto:kalender@arbejderen.dk">kalender@arbejderen.dk</a></li>
+																	<li><a href="mailto:annoncer@arbejderen.dk">annoncer@arbejderen.dk</a></li>
+															</ul>
+											</div>
+				</div>
+				<div class="col-md-3 p0">
+					<a class="btn btn-toggle-footer" data-toggle="collapse" href="#editors" role="button" aria-expanded="false">
+						<div class="col-10 p0">
+							<h5>Redaktion</h5>
+						</div>
+							<i class="fa fa-angle-down col-2" aria-hidden="true"></i>
+					</a>
+					<div class="collapse multi-collapse" id="editors">
+						<div class="footer-editors">
+							<p>Frederiksborgvej 11, 1. sal<br />
+2400 København NV<br />
+Hverdage 11:00 &#8211; 15:00</p>
+<p>Tlf: 30 20 55 20<br />
+<a href="mailto:redaktion@arbejderen.dk">redaktion@arbejderen.dk</a></p>
+<p><strong>ABONNEMENT:</strong></p>
+<p>Tlf: 30 20 01 20</p>
+<p><a href="mailto:abo@arbejderen.dk">abo@arbejderen.dk</a></p>
+<p>Mobilepay: 34045<br />
+Reg.nr.: 8411<br />
+Kontonr.:4074402</p>
+						</div>
+					</div>
+					<a class="btn btn-toggle-footer" data-toggle="collapse" href="#support" role="button" aria-expanded="false">
+						<div class="col-10 p0">
+							<h5>Arbejderens støttefond</h5>
+						</div>
+							<i class="fa fa-angle-down col-2" aria-hidden="true"></i>
+					</a>
+					<div class="collapse multi-collapse" id="support">
+
+						<div class="footer-support">
+							<p>Reg.nr.: 5361<br />
+Kontonr.: 249087<br />
+Mobilepay: 87278</p>
+<p>Ved udenlandske overførsler oplys også disse koder / For transfers abroad also use the Swift/Iban numbers:</p>
+<p>SWIFT-BIC: ALBADKKK<br />
+IBAN: DK0753610000249087</p>
+						</div>
+					</div>
+					<div class="col-md-3 p0">
+						<a class="btn btn-toggle-footer" data-toggle="collapse" href="#cheif_editor" role="button" aria-expanded="false">
+							<div class="col-10 p0">
+								<h5>Ansvarshavende redaktør</h5>
+							</div>
+							<i class="fa fa-angle-down col-2" aria-hidden="true"></i>
+						</a>
+						<div class="collapse multi-collapse" id="cheif_editor">
+							<div class="footer-support">
+								<p>Ansvarshavende redaktør:<br />
+Marc B. Sanganee<br />
+mbs@arbejderen.dk</p>
+<p>Arbejderen udgives af:<br />
+Kommunistisk Parti<br />
+Frederiksborgvej 11, 1. sal<br />
+2400 København NV</p>
+<p><a href="mailto:info@kommunister.dk">info@kommunister.dk</a><br />
+<a href="https://www.kommunister.dk">www.kommunister.dk</a></p>
+<p><a href="https://arbejderen.dk/cookies/">Cookies</a></p>
+							</div>
+						</div>
+						<br>
+					</div>
+					<a href="https://arbejderen.dk/om-dagbladet-arbejderen" class="btn btn-toggle-footer btn-link">
+						<div class="col-xs-6 p0">
+							<h5>Om Arbejderen</h5>
+						</div>
+					</a>
+				</div>
+				<div class="col-md-3 p0 footer-some">
+					<div class="row">
+						<div class="col-6 flex-vertically-centered p0">
+							<a href="https://soundcloud.com/arbejderen" target="_blank" rel="nofollow">
+								<span class="fa-stack fa-lg">
+									<i class="fa fa-circle fa-stack-2x"></i>
+									<i class="fa fa-soundcloud fa-stack-1x fa-inverse"></i>
+								</span>Soundcloud
+							</a>
+						</div>
+
+						<div class="col-6 flex-vertically-centered p0">
+							<a href="https://arbejderen.dk/rss" rel="nofollow"><i class="fa fa-rss" aria-hidden="true"></i> RSS FEEDS</a>
+						</div>
+
+						<hr>
+
+						<br>
+						<div class="center col-md-12 p0">
+						<h5>Følg Arbejderen</h5>
+						<a href="https://www.facebook.com/arbejderen/" target="_blank" rel="nofollow"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+						<span class="sep">|</span>
+						<a href="https://twitter.com/arbejderen" target="_blank" rel="nofollow"><i class="fa fa-twitter" aria-hidden="true"></i></a>
+						<span class="sep">|</span>
+						<a href="https://www.instagram.com/arbejderen/" target="_blank" rel="nofollow"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+						</div>
+					</div>
+				</div>
+				<hr>
+				<div class="col-md-12 pressenaevnet p0">
+					<a target="_blank" href="https://www.pressenaevnet.dk/">
+						<img src="https://arbejderen.dk/wp-content/uploads/2020/06/pn_logo.jpg" alt='Pressenævnets logo'>
+					</a>
+				</div>
+				<hr>
+				<div class="copyright">
+					Copyright © 2020 All Rights Reserved - Dagbladet Arbejderen
+					<br><br>
+					Webdesign og daglig drift: <a rel="nofollow" target="_blank" href="https://tetrabit.coop">tetrabit.coop</a>
+				</div>
+			</div>
+		</div>
+						<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"\/*"},{"not":{"href_matches":["\/wp-*.php","\/wp-admin\/*","\/wp-content\/uploads\/*","\/wp-content\/*","\/wp-content\/plugins\/*","\/wp-content\/themes\/Arbejderen\/*","\/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script type="text/javascript" id="adrotate-clicktracker-js-extra">
+/* <![CDATA[ */
+var click_object = {"ajax_url":"https:\/\/arbejderen.dk\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://arbejderen.dk/wp-content/plugins/adrotate-pro/library/jquery.adrotate.clicktracker.js" id="adrotate-clicktracker-js"></script>
+<script type="text/javascript" src="https://arbejderen.dk/wp-includes/js/dist/hooks.min.js?ver=4d63a3d491d11ffd8ac6" id="wp-hooks-js"></script>
+<script type="text/javascript" src="https://arbejderen.dk/wp-includes/js/dist/i18n.min.js?ver=5e580eb46a90c2b997e6" id="wp-i18n-js"></script>
+<script type="text/javascript" id="wp-i18n-js-after">
+/* <![CDATA[ */
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://arbejderen.dk/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.2" id="swv-js"></script>
+<script type="text/javascript" id="contact-form-7-js-before">
+/* <![CDATA[ */
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/arbejderen.dk\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    },
+    "cached": 1
+};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://arbejderen.dk/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.2" id="contact-form-7-js"></script>
+<script type="text/javascript" id="ppress-frontend-script-js-extra">
+/* <![CDATA[ */
+var pp_ajax_form = {"ajaxurl":"https:\/\/arbejderen.dk\/wp-admin\/admin-ajax.php","confirm_delete":"Are you sure?","deleting_text":"Deleting...","deleting_error":"An error occurred. Please try again.","nonce":"a13af7ee92","disable_ajax_form":"false","is_checkout":"0","is_checkout_tax_enabled":"0","is_checkout_autoscroll_enabled":"true"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="https://arbejderen.dk/wp-content/plugins/wp-user-avatar/assets/js/frontend.min.js?ver=4.16.6" id="ppress-frontend-script-js"></script>
+<script type="text/javascript" src="https://arbejderen.dk/wp-content/themes/Arbejderen/js/vendor/modernizr.min.js?ver=3.6.0-20190314" id="modernizr-script-js"></script>
+<!--[if lt IE 9]>
+<script type="text/javascript" src="https://arbejderen.dk/wp-content/themes/Arbejderen/js/vendor/respond.min.js?ver=1.4.2" id="respond-script-js"></script>
+<![endif]-->
+<!--[if lte IE 9]>
+<script type="text/javascript" src="https://arbejderen.dk/wp-content/themes/Arbejderen/js/vendor/html5shiv.min.js?ver=3.7.3" id="html5-shiv-script-js"></script>
+<![endif]-->
+<script type="text/javascript" src="https://arbejderen.dk/wp-includes/js/comment-reply.min.js?ver=6.8.3" id="comment-reply-js" async="async" data-wp-strategy="async"></script>
+<script type="text/javascript" src="https://arbejderen.dk/wp-content/themes/Arbejderen/js/vendor/bootstrap.min.js?ver=3.4.1" id="bootstrap-script-js"></script>
+<script type="text/javascript" src="https://arbejderen.dk/wp-content/themes/Arbejderen/js/main.js?ver=1.1.3" id="main-script-js"></script>
+		</body>
+		</html>
+
+<!-- Dynamic page generated in 0.455 seconds. -->
+<!-- Cached page generated by WP-Super-Cache on 2025-11-11 11:45:31 -->
+
+<!-- Compression = gzip -->
+<!-- super cache -->
