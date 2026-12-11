@@ -3,20 +3,24 @@
 
 /* 1. Your palette, defined once */
 :root {
-   --my-bg-light: #eff1f5;
-   --my-text-light: #4c4f69;
-   --my-accent-light: #40a02b;
+   --bg-light: #eff1f5;
+   --text-light: #4c4f69;
+   --accent-light: #40a02b;
 
-   --my-bg-dark: #1e1e2e;
-   --my-ov-dark: #313244;
-   --my-text-dark: #cdd6f4;
-   --my-accent-dark: #a6e3a1;
+   --bg-dark: #1e1e2e;
+   --ov-dark: #313244;
+   --text-dark: #cdd6f4;
+   --accent-dark: #a6e3a1;
+   font-family: "0xProto";
+}
 
-   --pico-font-family: "0xProto";
+
+body {
+   background-color: var(--background-colour);
 }
 
 h1 {
-   color: var(--pico-primary);
+   color: var(--accent-colour);
    font-size: 3rem;
    text-align: center;
    font-weight: 200;
@@ -24,36 +28,37 @@ h1 {
 }
 
 h2 {
+   color: var(--foreground-colour);
    font-size: 1.4rem;
    text-align: center;
    font-weight: 200;
    margin-bottom: 10px;
-   color: var(--pico-color);
 }
 
 h3 {
+   color: var(--foreground-colour);
    font-size: 1.4rem;
    text-align: center;
    font-weight: 200;
    margin-bottom: 10px;
-   color: var(--pico-color);
 }
 
 p {
+   color: var(--foreground-colour);
    font-size: 0.9rem;
    text-align: left;
    margin-left: 1rem;
 }
 
 hr {
-   color: var(--pico-primary);
+   color: var(--accent-colour);
 }
 
-.center{
+.center {
    text-align: center;
 }
 
-.title-card{
+.title-card {
    padding: 5rem;
 }
 
@@ -61,7 +66,7 @@ hr {
 .tui-border {
    padding-top: 1rem;
    margin: 1rem;
-   border: 3px solid var(--pico-primary);
+   border: 3px solid var(--accent-colour);
    border-radius: 20px;
 }
 
@@ -71,22 +76,21 @@ hr {
    margin-top: -43px;
    border-left-width: 10px;
 
-   border-color: var(--pico-background-color);
-   background-color: var(--pico-background-color);
-
+   border-color: var(--background-colour);
+   background-color: var(--background-colour);
 }
 
 
 /* Add a black background color to the top navigation */
 .topnav {
-   background-color: var(--pico-overlay-color);
+   background-color: var(--overlay-colour);
    overflow: hidden;
 }
 
 /* Style the links inside the navigation bar */
 .topnav a {
    float: left;
-   color: var(--pico-primary);
+   color: var(--accent-colour);
    text-align: center;
    padding: 10px 16px;
    text-decoration: none;
@@ -95,14 +99,14 @@ hr {
 
 /* Change the color of links on hover */
 .topnav a:hover {
-   background-color: var(--pico-color);
-   color: var(--pico-overlay-color);
+   background-color: var(--foreground-colour);
+   color: var(--overlay-colour);
 }
 
 /* Add a color to the active/current link */
 .topnav a.active {
-   background-color: var(--pico-primary);
-   color: var(--pico-overlay-color);
+   background-color: var(--accent-colour);
+   color: var(--overlay-colour);
 }
 
 
@@ -128,28 +132,25 @@ hr {
 /* 2. Light mode uses the light palette */
 [data-theme="light"],
 :root:not([data-theme="dark"]) {
-   --pico-background-color: var(--my-bg-light);
-   --pico-color: var(--my-text-light);
-   --pico-primary: var(--my-accent-light);
-   --pico-primary-background: var(--my-accent-light);
+   --background-colour: var(--bg-light);
+   --foreground-colour: var(--text-light);
+   --accent-colour: var(--accent-light);
 }
 
 /* 3. Dark mode, written twice, but now it's only references */
 @media (prefers-color-scheme: dark) {
    :root:not([data-theme]) {
-      --pico-background-color: var(--my-bg-dark);
-      --pico-overlay-color: var(--my-ov-dark);
-      --pico-color: var(--my-text-dark);
-      --pico-primary: var(--my-accent-dark);
-      --pico-primary-background: var(--my-accent-dark);
+      --background-colour: var(--bg-dark);
+      --foreground-colour: var(--text-dark);
+      --overlay-colour: var(--ov-dark);
+      --accent-colour: var(--accent-dark);
    }
 }
 
 [data-theme="dark"] {
-   --pico-background-color: var(--my-bg-dark);
-   --pico-color: var(--my-text-dark);
-   --pico-primary: var(--my-accent-dark);
-   --pico-primary-background: var(--my-accent-dark);
+   --background-colour: var(--bg-dark);
+   --foreground-colour: var(--text-dark);
+   --accent-colour: var(--accent-dark);
 }
 
 /* Fonts and shit */
