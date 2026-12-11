@@ -1,0 +1,41 @@
+:root {
+   --bg-light: #eff1f5;
+   --text-light: #4c4f69;
+   --accent-light: #40a02b;
+
+   --bg-dark: #1e1e2e;
+   --ov-dark: #313244;
+   --text-dark: #cdd6f4;
+   --subtext-dark: #6c7086;
+   --accent-dark: #a6e3a1;
+
+}
+
+/* Colour */
+/* 2. Light mode uses the light palette */
+[data-theme="light"],
+:root:not([data-theme="dark"]) {
+   --background-colour: var(--bg-light);
+   --foreground-colour: var(--text-light);
+   --accent-colour: var(--accent-light);
+}
+
+/* 3. Dark mode, written twice, but now it's only references */
+@media (prefers-color-scheme: dark) {
+   :root:not([data-theme]) {
+      --background-colour: var(--bg-dark);
+      --foreground-colour: var(--text-dark);
+      --subtext-colour: var(--subtext-dark);
+      --overlay-colour: var(--ov-dark);
+      --accent-colour: var(--accent-dark);
+   }
+}
+
+[data-theme="dark"] {
+   --background-colour: var(--bg-dark);
+   --foreground-colour: var(--text-dark);
+   --subtext-colour: var(--subtext-dark);
+   --overlay-colour: var(--ov-dark);
+   --accent-colour: var(--accent-dark);
+}
+

@@ -3,20 +3,13 @@
 
 /* 1. Your palette, defined once */
 :root {
-   --bg-light: #eff1f5;
-   --text-light: #4c4f69;
-   --accent-light: #40a02b;
-
-   --bg-dark: #1e1e2e;
-   --ov-dark: #313244;
-   --text-dark: #cdd6f4;
-   --accent-dark: #a6e3a1;
    font-family: "0xProto";
 }
 
 
 body {
    background-color: var(--background-colour);
+   margin: 0px;
 }
 
 h1 {
@@ -37,6 +30,7 @@ h2 {
 
 h3 {
    color: var(--foreground-colour);
+   margin-top: 0px;
    font-size: 1.4rem;
    text-align: center;
    font-weight: 200;
@@ -56,6 +50,7 @@ hr {
 
 .center {
    text-align: center;
+   color: var(--subtext-colour);
 }
 
 .title-card {
@@ -85,6 +80,7 @@ hr {
 .topnav {
    background-color: var(--overlay-colour);
    overflow: hidden;
+   margin-bottom: 2rem;
 }
 
 /* Style the links inside the navigation bar */
@@ -94,6 +90,7 @@ hr {
    text-align: center;
    padding: 10px 16px;
    text-decoration: none;
+   margin
    font-size: 17px;
 }
 
@@ -107,50 +104,6 @@ hr {
 .topnav a.active {
    background-color: var(--accent-colour);
    color: var(--overlay-colour);
-}
-
-
-/* body { */
-/*    --pico-font-family: 'consolas', serif; */
-/*    line-height: 1.3; */
-/*    color: #cdd6f4; */
-/*    max-width: 800px; */
-/*    margin: 0 auto; */
-/*    padding: 20px; */
-/* } */
-
-/* .image { */
-/*    width: 70%; */
-/*    display: block; */
-/*    margin-left: auto; */
-/*    margin-right: auto; */
-/*    margin-top: 20px; */
-/*    border-radius: 25px; */
-/* } */
-
-/* Colour */
-/* 2. Light mode uses the light palette */
-[data-theme="light"],
-:root:not([data-theme="dark"]) {
-   --background-colour: var(--bg-light);
-   --foreground-colour: var(--text-light);
-   --accent-colour: var(--accent-light);
-}
-
-/* 3. Dark mode, written twice, but now it's only references */
-@media (prefers-color-scheme: dark) {
-   :root:not([data-theme]) {
-      --background-colour: var(--bg-dark);
-      --foreground-colour: var(--text-dark);
-      --overlay-colour: var(--ov-dark);
-      --accent-colour: var(--accent-dark);
-   }
-}
-
-[data-theme="dark"] {
-   --background-colour: var(--bg-dark);
-   --foreground-colour: var(--text-dark);
-   --accent-colour: var(--accent-dark);
 }
 
 /* Fonts and shit */
