@@ -57,7 +57,8 @@ hr {
 }
 
 .title-card {
-   padding: 5rem;
+   padding-bottom: 5rem;
+   padding-top: 5rem;
 }
 
 .tui-border {
