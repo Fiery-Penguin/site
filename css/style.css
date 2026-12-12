@@ -30,6 +30,7 @@ h2 {
 
 h3 {
    color: var(--foreground-colour);
+   font-style: italic;
    margin-top: 0px;
    font-size: 1.4rem;
    text-align: center;
@@ -86,7 +87,8 @@ hr {
 /* Style the links inside the navigation bar */
 .topnav a {
    float: left;
-   color: var(--accent-colour);
+   color: var(--foreground-colour);
+   font-style: italic;
    text-align: center;
    padding: 10px 16px;
    text-decoration: none;
@@ -95,8 +97,8 @@ hr {
 
 /* Change the color of links on hover */
 .topnav a:hover {
-   background-color: var(--foreground-colour);
-   color: var(--overlay-colour);
+   background-color: var(--overlay-colour);
+   color: var(--accent-colour);
 }
 
 /* Add a color to the active/current link */
