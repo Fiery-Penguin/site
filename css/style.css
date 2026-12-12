@@ -6,7 +6,6 @@
    font-family: "0xProto";
 }
 
-
 body {
    background-color: var(--background-colour);
    margin: 0px;
@@ -60,7 +59,6 @@ hr {
    padding: 5rem;
 }
 
-
 .tui-border {
    padding-top: 1rem;
    margin: 1rem;
@@ -78,7 +76,6 @@ hr {
    background-color: var(--background-colour);
 }
 
-
 /* Add a black background color to the top navigation */
 .topnav {
    background-color: var(--overlay-colour);
@@ -93,7 +90,6 @@ hr {
    text-align: center;
    padding: 10px 16px;
    text-decoration: none;
-   margin
    font-size: 17px;
 }
 
