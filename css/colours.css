@@ -1,6 +1,8 @@
 :root {
-   --bg-light: #faf4ed;
    --text-light: #464261;
+   --subtext-light: #797593;
+   --ov-light: #f2e9e1;
+   --bg-light: #faf4ed;
    --accent-light: #ea9d34;
 
    --bg-dark: #191724;
@@ -15,9 +17,11 @@
 /* 2. Light mode uses the light palette */
 [data-theme="light"],
 :root:not([data-theme="dark"]) {
-   --background-colour: var(--bg-light);
-   --foreground-colour: var(--text-light);
-   --accent-colour: var(--accent-light);
+      --background-colour: var(--bg-light);
+      --foreground-colour: var(--text-light);
+      --subtext-colour: var(--subtext-light);
+      --overlay-colour: var(--ov-light);
+      --accent-colour: var(--accent-light);
 }
 
 /* 3. Dark mode, written twice, but now it's only references */
