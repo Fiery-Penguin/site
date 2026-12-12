@@ -1,13 +1,13 @@
 :root {
-   --bg-light: #eff1f5;
-   --text-light: #4c4f69;
-   --accent-light: #40a02b;
+   --bg-light: #faf4ed;
+   --text-light: #464261;
+   --accent-light: #ea9d34;
 
-   --bg-dark: #1e1e2e;
-   --ov-dark: #313244;
-   --text-dark: #cdd6f4;
+   --bg-dark: #191724;
+   --ov-dark: #26233a;
+   --text-dark: #e0def4;
    --subtext-dark: #6c7086;
-   --accent-dark: #a6e3a1;
+   --accent-dark: #f6c177;
 
 }
 
