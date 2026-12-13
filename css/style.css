@@ -81,7 +81,7 @@ hr {
 /* Add a black background color to the top navigation */
 .topnav {
    display: flex;
-   flex-wrap: nowrap;
+   overflow-x: auto;
    background-color: var(--overlay-colour);
    overflow: hidden;
    margin-bottom: 2rem;
@@ -93,7 +93,7 @@ hr {
    color: var(--foreground-colour);
    font-style: italic;
    text-align: center;
-   font-size: clamp(0.1rem, 3.3vw, 17px);
+   font-size: clamp(0.9rem, 3.3vw, 17px);
    padding: 10px clamp(1px, 3vw, 16px);
    text-decoration: none;
 }
