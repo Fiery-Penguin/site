@@ -45,6 +45,25 @@ p {
    margin-left: 1rem;
 }
 
+/* Numered List */
+li {
+   color: var(--foreground-colour);
+   font-size: 0.9rem;
+   text-align: left;
+   margin-left: 1rem;
+}
+
+label {
+   color: var(--foreground-colour);
+   font-size: 0.9rem;
+   text-align: left;
+}
+
+input {
+   margin-left: 1rem;
+}
+
+
 hr {
    color: var(--accent-colour);
    width: 60%;

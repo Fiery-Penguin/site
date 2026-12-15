@@ -5,7 +5,24 @@
 }
 
 .container div {
-  background-color: --background-colour;
-  /* margin: 10px; */
-  /* padding: 20px; */
-  /* font-size: 30px; */
+   background-color: --background-colour;
+   /* margin: 10px; */
+   /* padding: 20px; */
+   /* font-size: 30px; */
+}
+
+.recipe-container {
+   display: grid;
+   margin-inline: auto;
+   justify-content: center;
+   grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+   max-width: 1500px;
+   background-color: --background-colour;
+}
+
+.recipe-container div {
+   background-color: --background-colour;
+   /* margin: 10px; */
+   /* padding: 20px; */
+   /* font-size: 30px; */
+}
