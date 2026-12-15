@@ -43,6 +43,8 @@ p {
    font-size: 0.9rem;
    text-align: left;
    margin-left: 1rem;
+   margin-top: 0px;
+   margin-bottom: 0px;
 }
 
 /* Numered List */
@@ -82,6 +84,7 @@ hr {
 
 .tui-border {
    padding-top: 1rem;
+   padding-bottom: 1rem;
    margin: 1rem;
    border: 3px solid var(--accent-colour);
    border-radius: 20px;

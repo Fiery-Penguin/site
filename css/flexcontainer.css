@@ -11,6 +11,23 @@
    /* font-size: 30px; */
 }
 
+.recipe-header {
+   display: grid;
+   margin-inline: auto;
+   justify-content: center;
+   margin-top: 0;
+   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+   max-width: 1500px
+   background-color: --background-colour;
+}
+
+.recipe-header div {
+   background-color: --background-colour;
+   /* margin: 10px; */
+   /* padding: 20px; */
+   /* font-size: 30px; */
+}
+
 .recipe-container {
    display: grid;
    margin-inline: auto;
